@@ -1,48 +1,48 @@
 # Roadmap
 
-The following features are planned for implementation by the end of June 2013.
+## Features planned for completion by June 2013
 
 ### Subsetting and aggregation of gridded datasets
 The [AO-DAAC application](http://projects.arcs.org.au/trac/aodaac/) will be integrated into the portal. The AO-DAAC is an application developed by the CSIRO that allows users to subset and aggregate data split across multiple files into a single file for download.  This will be integrated with the enhancements to the download cart and animation features (see below).  
 
-Track data downloads
+### Track data downloads
 
-Download cart
+### Download cart
 
-Interactive help
+### Interactive help
 
-User cancel of transect
+### User cancel of transect
 
-Data filtering
+### Data filtering
 
-Multiple download formats
+### Multiple download formats
 
-Layer filtering
+### Layer filtering
 
-Deployment scripts
+### Deployment scripts
 
-Charting
+### Charting
 
-Button to remove inactive layers
+### Button to remove inactive layers
 
-Test for unavailable layers
+### Test for unavailable layers
 
-ANDS DOI
+### ANDS DOI
 
-Externalise portal config
+### Externalise portal config
 
-Improve time slice selector in animate feature
+### Improve time slice selector in animate feature
 
-Add date range and bounding box to faceted search
+### Add date range and bounding box to faceted search
 
-The following features are also under consideration
+## Other features under consideration
 
-OpenID to work with external providers
+### OpenID to work with external providers
 
-Improve layout of admin area
+### Improve layout of admin area
 
-Support metadata records with multiple layers
+### Support metadata records with multiple layers
 
-Harmonise AODAAC and animation features
+### Harmonise AODAAC and animation features
 
-Consolidate WMS and WFS scanner controls
+### Consolidate WMS and WFS scanner controls
