@@ -30,7 +30,7 @@ The [AO-DAAC application](http://projects.arcs.org.au/trac/aodaac/) will be inte
 The user will be able to filter layers on the map. For example, the user may select to filter by year and profile number.  Filtering options will appear in the right hand panel under a "filter" tab.  The filtering options displayed will be configured in the admin interface.  In other words, an admin user will need to add the filterable fields for each layer.  The admin user will be able to select these fields from a list scanned from the server.
 
 ### Data filtering
-If the user clicks the download button, the filters applied to the layers will also be applied to the data. This will allow the user to download the backend data as either CSV or KML.  If the data was harvested from NetCDF files, there will also be an option to download a list of OPeNDAP URLs (which will be useful for large datasets). 
+If the user clicks the download button, the filters applied to the layers will be applied to the data itself (ie. the database that sits behind the WMS layer). This will allow the user to download data from the database as either CSV or KML.  If the data was harvested from NetCDF files, there will also be an option to download a list of OPeNDAP URLs (which will be useful for large datasets). 
 
 ### Multiple download formats
 The data filtering feature (above) will allow multiple download formats.
