@@ -22,13 +22,16 @@ The menu tree will be replaced with a faceted search.  Classifications will incl
 ### Subsetting and aggregation of gridded datasets
 The [AO-DAAC application](http://projects.arcs.org.au/trac/aodaac/) will be integrated into the portal. The AO-DAAC is an application developed by the CSIRO that allows users to subset and aggregate gridded data split across multiple files into a single file for download.  This will be integrated with the enhancements to the download cart and animation features (see below).  
 
-### User cancel of transect
+### Layer filtering
+The user will be able to filter layers on the map. For example, the user may select to filter by year, or profile number, etc.  Filtering options will appear in the right hand panel under a "filter" tab.  The filtering options displayed will be configured in the admin interface.  In other words, an admin user will need to add the filterable fields for each layer.  The admin user will be able to select these from a list scanned from the server.
 
 ### Data filtering
+If the user clicks the download button, the filters applied to the layers will also be applied to the data. This will allow the user to download the backend data as either CSV or KML.  If the data was harvested from NetCDF files, there will also be an option to download a list of OPeNDAP URLs (which will be useful for large datasets). 
 
 ### Multiple download formats
+The data filtering feature (above) will allows multiple download formats.
 
-### Layer filtering
+### User cancel of transect
 
 ### Deployment scripts
 
