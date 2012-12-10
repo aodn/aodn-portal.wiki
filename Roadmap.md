@@ -1,5 +1,16 @@
 # Roadmap
 
+## Product vision
+The portal is a web application for finding and downloading geospatial data.  By the end of June 2013 you will be able to download data in three easy steps:
+
+1. You will find datasets by browsing classifications (such as parameter, location and organisation) in any order and in any combination.
+2. You will be able to refine and visualise the datasets that you have selected.  (eg. filter, aggregate, animate, and plot).
+3. You will download your data bundle with a single click.  The download button will be clear and inviting.
+
+The user interface will be responsive, robust, and it will hide backend complexity from the user.  
+
+![Product vision](https://8e7942cd-a-62cb3a1a-s-sites.googlegroups.com/site/emiiscrumwhiteboard/product-vision/vision.png?attachauth=ANoY7cqnT6H7r2iJfu5CdBDAfLt6fSi_HATnisRClVEqXrFNuZ_8FA3Fl_KE4xIWfsvb7hciKNnO99uZWe8oifyCxgouusrW8PTXsXmNekcb0gXJ1aqcyioZL9T1X5yNGxITN_AuU5jxuZ358IcBdwu0cE0Tqpw7SxmfGmrOegB9glkd4R40plTuApGTMWTZE9ZqSTyPE9hyiNA6uvZnSy4wjyOarzrOlB28H3il1Ez1HlMOqDJEbwU%3D&attredirects=0)
+
 ## Features planned for completion by June 2013
 
 ### Download cart
