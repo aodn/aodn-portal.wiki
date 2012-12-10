@@ -83,4 +83,4 @@ Metadata records may be associated with multiple layers.  When such a record is 
 The AODAAC and animation features both allow the user to select a space and time region for a gridded dataset.  One feature is for downloading, and the other for visialisation.  We will harmonise these so that it becomes a single feature.  The user can then visualise a gridded dataset across time, and then download the time/space region of interest.
 
 ### Consolidate WMS and WFS scanner controls
-The WMS and WFS scanner controls will be consolidated into a single scanner control area withing the admin section.
+The WMS and WFS scanner controls will be consolidated into a single scanner control area within the admin section.
