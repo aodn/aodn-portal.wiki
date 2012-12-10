@@ -3,11 +3,10 @@
 ## Features planned for completion by June 2013
 
 ### Subsetting and aggregation of gridded datasets
-The [AO-DAAC application](http://projects.arcs.org.au/trac/aodaac/) will be integrated into the portal. The AO-DAAC is an application developed by the CSIRO that allows users to subset and aggregate data split across multiple files into a single file for download.  This will be integrated with the enhancements to the download cart and animation features (see below).  
-
-### Track data downloads
+The [AO-DAAC application](http://projects.arcs.org.au/trac/aodaac/) will be integrated into the portal. The AO-DAAC is an application developed by the CSIRO that allows users to subset and aggregate gridded data split across multiple files into a single file for download.  This will be integrated with the enhancements to the download cart and animation features (see below).  
 
 ### Download cart
+The download cart allows user to add content for download as a sipped data bundle. The contents of the portal map will BE the contents of the download cart. In other words, the portal map will be a visualisation of the data to be downloaded. A list view will also be available. There will be a prominent download button on the map view. When the user clicks this, the data represented on the map will be downloaded. The data can be in three forms. 1. Data "attached" to the metadata record. 2. The data in the DB that sits behind the WMS. 3. AO-DAAC subsets/aggreagations
 
 ### Interactive help
 
@@ -28,6 +27,8 @@ The [AO-DAAC application](http://projects.arcs.org.au/trac/aodaac/) will be inte
 ### Test for unavailable layers
 
 ### ANDS DOI
+
+### Track data downloads
 
 ### Externalise portal config
 
