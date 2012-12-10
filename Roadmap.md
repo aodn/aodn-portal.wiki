@@ -40,8 +40,10 @@ The data filtering feature (above) will allows multiple download formats.
 ### Button to remove inactive layers
 
 ### Test for unavailable layers
+The portal will detect outages behind the scenes and 'grey out' layers and/or entire folders in the layer tree to indicate cached or unavailable. The data owners will receive email warnings if their layers become unavailable. (This could be handled by the WMS scanner - meaning that data owners will receive emails each time the scanner runs until they fix the issue). The data owners will also have the ability to log in and rescan their own WMS servers once they have rectified problems at their end
 
 ### ANDS DOI
+We will add support for ANDS [Digital Object Identifiers](http://ands.org.au/guides/doi.html)
 
 ### Track data downloads
 
