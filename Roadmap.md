@@ -32,12 +32,16 @@ If the user clicks the download button, the filters applied to the layers will a
 The data filtering feature (above) will allows multiple download formats.
 
 ### User cancel of transect
+There is a button to start a transect, but a double click is required to terminate transect creation.  This is confusing some users, so we will add a button to end the transect.  
 
 ### Deployment scripts
+We will create chef scripts for portal installation.  We may also create an image that can be launched in the [NeCTAR Research Cloud](http://www.nectar.org.au/research-cloud).
 
 ### Charting
+A charting application was developed by [AIMS](http://www.aims.gov.au/) (with [IMOS](http://www.imos.org.au/) funding). This will allow users to create plots of time series datasets discovered in the portal.  The charting application will run as a stand-alone instance, but we will link to it from within the portal.  The charting application should be released as a separate open-source project. 
 
 ### Button to remove inactive layers
+A button will be added to the map controls, that when clicked, will remove all unchecked layers.
 
 ### Test for unavailable layers
 The portal will detect outages behind the scenes and 'grey out' layers and/or entire folders in the layer tree to indicate cached or unavailable. The data owners will receive email warnings if their layers become unavailable. (This could be handled by the WMS scanner - meaning that data owners will receive emails each time the scanner runs until they fix the issue). The data owners will also have the ability to log in and rescan their own WMS servers once they have rectified problems at their end
