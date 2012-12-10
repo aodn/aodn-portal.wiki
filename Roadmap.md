@@ -33,13 +33,13 @@ The user will be able to filter layers on the map. For example, the user may sel
 If the user clicks the download button, the filters applied to the layers will also be applied to the data. This will allow the user to download the backend data as either CSV or KML.  If the data was harvested from NetCDF files, there will also be an option to download a list of OPeNDAP URLs (which will be useful for large datasets). 
 
 ### Multiple download formats
-The data filtering feature (above) will allows multiple download formats.
+The data filtering feature (above) will allow multiple download formats.
 
 ### User cancel of transect
-There is a button to start a transect, but a double click is required to terminate transect creation.  This is confusing some users, so we will add a button to end the transect.  
+There is a button to start a transect, but a double click is required to terminate it.  This is confusing to some users, so we will add a button to end the transect.  
 
 ### Deployment scripts
-We will create chef scripts for portal installation.  We may also create an image that can be launched in the [NeCTAR Research Cloud](http://www.nectar.org.au/research-cloud).
+We will create chef scripts for portal installation.  We may also create a VM image that can be launched in the [NeCTAR Research Cloud](http://www.nectar.org.au/research-cloud).
 
 ### Charting
 A charting application was developed by [AIMS](http://www.aims.gov.au/) (with [IMOS](http://www.imos.org.au/) funding). This will allow users to create plots of time series datasets discovered in the portal.  The charting application will run as a stand-alone instance, but we will link to it from within the portal.  The charting application should be released as a separate open-source project. 
