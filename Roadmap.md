@@ -92,9 +92,9 @@ Search for collections using facets such as parameter, location, platform, organ
 ![Search](https://sites.google.com/site/emiiscrumwhiteboard/_/rsrc/1360285134457/product-vision/B%20-%20Step%201.png)
 
 
-Visualise and subset selected collections.  For example, select ship tracks from a particular year.
+Visualise and subset selected collections.  For example, select data from a particular ship in a particular year - results are reflected in what you see on the map.  Data can also be animated, charted etc. 
 ![Filter](https://sites.google.com/site/emiiscrumwhiteboard/_/rsrc/1360285148967/product-vision/C%20-%20Step%202.png)
 
 
-**Mockup 4. Download**
+Download the subsetted data in any format.
 ![Download](https://sites.google.com/site/emiiscrumwhiteboard/_/rsrc/1360285171785/product-vision/D%20-%20Step%203.png)
