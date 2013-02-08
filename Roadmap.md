@@ -84,15 +84,15 @@ The WMS and WFS scanner controls will be consolidated into a single scanner cont
 
 ### Mockup of New Interface
 
-**Mockup 1. Welcome**
+Landing page
 ![Home](https://sites.google.com/site/emiiscrumwhiteboard/_/rsrc/1360285101324/product-vision/A%20-%20Welcome.png)
 
 
-**Mockup 2. Search**
+Search for collections using facets such as parameter, location, platform, organisation etc. Search results appear in the middle.
 ![Search](https://sites.google.com/site/emiiscrumwhiteboard/_/rsrc/1360285134457/product-vision/B%20-%20Step%201.png)
 
 
-**Mockup 3. Visualise and Filter**
+Visualise and subset selected collections.  For example, select ship tracks from a particular year.
 ![Filter](https://sites.google.com/site/emiiscrumwhiteboard/_/rsrc/1360285148967/product-vision/C%20-%20Step%202.png)
 
 
