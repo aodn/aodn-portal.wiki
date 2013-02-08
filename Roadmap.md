@@ -85,13 +85,16 @@ The WMS and WFS scanner controls will be consolidated into a single scanner cont
 ### Mockup of New Interface
 
 ![Home](https://sites.google.com/site/emiiscrumwhiteboard/_/rsrc/1360285101324/product-vision/A%20-%20Welcome.png)
-Welcome
+**Mockup 1. Welcome**
+
 
 ![Search](https://sites.google.com/site/emiiscrumwhiteboard/_/rsrc/1360285134457/product-vision/B%20-%20Step%201.png)
-Search
+**Mockup 2. Search**
+
 
 ![Filter](https://sites.google.com/site/emiiscrumwhiteboard/_/rsrc/1360285148967/product-vision/C%20-%20Step%202.png)
-Visualise and Filter
+**Mockup 3. Visualise and Filter**
+
 
 ![Download](https://sites.google.com/site/emiiscrumwhiteboard/_/rsrc/1360285171785/product-vision/D%20-%20Step%203.png)
-Download
+**Mockup 4. Download**
