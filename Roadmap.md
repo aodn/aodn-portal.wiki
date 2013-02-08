@@ -83,4 +83,8 @@ The AODAAC and animation features both allow the user to select a space and time
 The WMS and WFS scanner controls will be consolidated into a single scanner control area within the admin section.
 
 ### Mockup of New Interface
-[Search](https://docs.google.com/file/d/0B-vqak34_BQoTU5oNC1pVjRYN0U/edit?usp=sharing)
+
+![Home](https://docs.google.com/file/d/0B-vqak34_BQoTnNhY3FoVFRvemM/edit?usp=sharing)
+![Search](https://docs.google.com/file/d/0B-vqak34_BQoZjVpZE1rcnl6SjA/edit?usp=sharing)
+![Filter](https://docs.google.com/file/d/0B-vqak34_BQoZjVpZE1rcnl6SjA/edit?usp=sharing)
+![Download](https://docs.google.com/file/d/0B-vqak34_BQoTnNhY3FoVFRvemM/edit?usp=sharing)
