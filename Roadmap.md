@@ -9,10 +9,7 @@ The AODN portal is a web application for finding and downloading geospatial data
 
 The user interface will be responsive, robust, and it will hide backend complexity from the user.  
 
-![Product vision](https://8e7942cd-a-62cb3a1a-s-sites.googlegroups.com/site/emiiscrumwhiteboard/product-vision/vision.png?attachauth=ANoY7cqnT6H7r2iJfu5CdBDAfLt6fSi_HATnisRClVEqXrFNuZ_8FA3Fl_KE4xIWfsvb7hciKNnO99uZWe8oifyCxgouusrW8PTXsXmNekcb0gXJ1aqcyioZL9T1X5yNGxITN_AuU5jxuZ358IcBdwu0cE0Tqpw7SxmfGmrOegB9glkd4R40plTuApGTMWTZE9ZqSTyPE9hyiNA6uvZnSy4wjyOarzrOlB28H3il1Ez1HlMOqDJEbwU%3D&attredirects=0)
-Rough mock-up of the user interface.
-Search will be on the left. Visualisation and data refinement will be to the right.
-There will be a large download button.
+See below for a mockup of the new interface
 
 
 ## Features planned for completion by June 2013
@@ -84,3 +81,6 @@ The AODAAC and animation features both allow the user to select a space and time
 
 ### Consolidate WMS and WFS scanner controls
 The WMS and WFS scanner controls will be consolidated into a single scanner control area within the admin section.
+
+### Mockup of New Interface
+[Search](https://docs.google.com/file/d/0B-vqak34_BQoTU5oNC1pVjRYN0U/edit?usp=sharing)
