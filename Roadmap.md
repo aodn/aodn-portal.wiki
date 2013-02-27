@@ -32,38 +32,14 @@ If the user clicks the download button, the filters applied to the layers will b
 ### Multiple download formats
 The data filtering feature (above) will allow multiple download formats.
 
-### User cancel of transect
-There is a button to start a transect, but a double click is required to terminate it.  This is confusing to some users, so we will add a button that will end the transect.  
-
 ### Deployment scripts
 We will create chef scripts for portal installation.  We may also create a VM image that can be launched in the [NeCTAR Research Cloud](http://www.nectar.org.au/research-cloud).
-
-### Charting
-A charting application was developed by [AIMS](http://www.aims.gov.au/) (with [IMOS](http://www.imos.org.au/) funding). This will allow users to create plots of time series datasets discovered in the portal.  The charting application will run as a stand-alone instance, but we will link to it from within the portal.  The charting application should be released as a separate open-source project. 
-
-### Button to remove inactive layers
-A button will be added to the map controls, that when clicked, will remove all unchecked layers.
-
-### Test for unavailable layers
-The portal will detect outages behind the scenes and 'grey out' layers and/or entire folders in the layer tree to indicate cached or unavailable. The data owners will receive email warnings if their layers become unavailable. (This could be handled by the WMS scanner - meaning that data owners will receive emails each time the scanner runs until they fix the issue). The data owners will also have the ability to log in and rescan their own WMS servers once they have rectified problems at their end
-
-### ANDS DOI
-We will add support for ANDS [Digital Object Identifiers](http://ands.org.au/guides/doi.html)
-
-### Track data downloads
-We will add a log of data downloaded by portal users - for statistical purposes.
 
 ### Externalise portal config
 We will externalise portal configuration so that people/groups can run up their own portal instance and configure it without needing to modify the code base.
 
-### Improve time slice selector in animate feature
-It is possible to select an individual time slice using the animation feature.  This is not, however, very intuitive.  We will improve this time slice selection feature so that it is more obvious.
-
 ### Add date range and bounding box to faceted search
 We will add "from date", "to date", and a bounding box to the faceted search feature.
-
-### Interactive help
-A context sensitive help feature.
 
 ## Other features under consideration
 
@@ -81,6 +57,30 @@ The AODAAC and animation features both allow the user to select a space and time
 
 ### Consolidate WMS and WFS scanner controls
 The WMS and WFS scanner controls will be consolidated into a single scanner control area within the admin section.
+
+### Charting
+A charting application was developed by [AIMS](http://www.aims.gov.au/) (with [IMOS](http://www.imos.org.au/) funding). This will allow users to create plots of time series datasets discovered in the portal.  The charting application will run as a stand-alone instance, but we will link to it from within the portal.  The charting application should be released as a separate open-source project. 
+
+### Button to remove inactive layers
+A button will be added to the map controls, that when clicked, will remove all unchecked layers.
+
+### Test for unavailable layers
+The portal will detect outages behind the scenes and 'grey out' layers and/or entire folders in the layer tree to indicate cached or unavailable. The data owners will receive email warnings if their layers become unavailable. (This could be handled by the WMS scanner - meaning that data owners will receive emails each time the scanner runs until they fix the issue). The data owners will also have the ability to log in and rescan their own WMS servers once they have rectified problems at their end
+
+### ANDS DOI
+We will add support for ANDS [Digital Object Identifiers](http://ands.org.au/guides/doi.html)
+
+### Track data downloads
+We will add a log of data downloaded by portal users - for statistical purposes.
+
+### User cancel of transect
+There is a button to start a transect, but a double click is required to terminate it.  This is confusing to some users, so we will add a button that will end the transect.  
+
+### Improve time slice selector in animate feature
+It is possible to select an individual time slice using the animation feature.  This is not, however, very intuitive.  We will improve this time slice selection feature so that it is more obvious.
+
+### Interactive help
+A context sensitive help feature.
 
 ### Mockup of New Interface
 
