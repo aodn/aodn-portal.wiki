@@ -1,7 +1,7 @@
 # Roadmap
 
 ## Product vision
-The AODN portal is a web application for finding and downloading geospatial data.  By the end of June 2013 you will be able to download data in three easy steps:
+The AODN portal is a web application for finding and downloading geospatial data.  By the end of 2013 you will be able to download data in three easy steps:
 
 1. You will find datasets by browsing classifications (such as parameter, location and organisation) in any order and in any combination.
 2. You will be able to refine and visualise the datasets that you have selected.  (eg. filter, aggregate, animate, and plot).
