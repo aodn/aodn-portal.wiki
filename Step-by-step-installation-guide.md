@@ -25,14 +25,14 @@ Please download and install tomcat from [here](http://tomcat.apache.org/download
 
 It is recommended that you _do not_ install tomcat using apt-get or yum. If you install tomcat using one of these package managers you may end up missing a jar needed by grails.
 
-Make sure Tomcat is running be pointing your browser at hostname:8080.  You should see a web page telling you that Tomcat is installed correctly.
+Make sure Tomcat is running by pointing your browser at hostname:8080.  You should see a web page telling you that Tomcat is installed correctly.
 
 ## Portal Installation
 
 ### Deploy the war
 Download the latest war from [here](http://binary.aodn.org.au/).
 
-Rename the war to be aodn.war
+Rename the war to something appropriate.  E.g. aodn.war
 
 Copy to the tomcat webapps directory ($CATALINA_HOME/webapps)
 
