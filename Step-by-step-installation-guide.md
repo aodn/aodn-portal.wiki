@@ -48,7 +48,11 @@ Rename it to match you webapp name (which we called aodn). ie. Rename it to Aodn
 
 Copy Aodn.groovy to $CATALINA_HOME/conf/Catalina/localhost/
 
-Modify Aodn.groovy as appropriate.
+Modify Aodn.groovy as appropriate.  You'll definitely need to change a couple of the URLs:
+// URLs
+grails.serverURL = "http://your_host_name:8080/aodn"
+...
+openIdProvider.url = "https://www.google.com/accounts/o8/id"
 
 You will also need to modify your context.xml which should be in $CATALINA_HOME/conf
 
@@ -74,5 +78,4 @@ See [here](https://github.com/aodn/aodn-portal/wiki/Getting-Started) for instruc
 If you see the following error in catalina.out you have a problem in your configuration.  Please review the configuration instructions above.
 
 javax.naming.NameNotFoundException: Name [jdbc/aodnportal] is not bound in this Context. Unable to find [jdbc]
-
 
