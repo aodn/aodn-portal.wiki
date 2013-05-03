@@ -53,14 +53,8 @@ Modify Aodn.groovy as appropriate.
 You will also need to modify your context.xml which should be in $CATALINA_HOME/conf
 
 Add the following elements:
-<Environment name="aodn.configuration" value="**PATH_TO**/conf/Catalina/localhost/Aodn.groovy" type="java.lang.String" override="true"/>
+&lt;Environment name="aodn.configuration" value="**PATH_TO**/conf/Catalina/localhost/Aodn.groovy" type="java.lang.String" override="true"/&gt;
 
-<Resource name="jdbc/aodnportal" auth="Container"  
-type="javax.sql.DataSource" driverClassName="org.postgresql.Driver" 
-url="jdbc:postgresql://localhost:5432/aodn_portal" 
-validationQuery="select version()" 
-username="**XXXXX**" password="**XXXXX**"  
-maxActive="20" maxIdle="10" maxWait="60" 
-testOnBorrow="true" testWhileIdle="true" testOnReturn="true"/> 
+&lt;Resource name="jdbc/aodnportal" auth="Container" type="javax.sql.DataSource" driverClassName="org.postgresql.Driver" url="jdbc:postgresql://localhost:5432/aodn_portal" validationQuery="select version()" username="**XXXXX**" password="**XXXXX**" maxActive="20" maxIdle="10" maxWait="60" testOnBorrow="true" testWhileIdle="true" testOnReturn="true"/&gt;
 
  
