@@ -67,3 +67,12 @@ You should see an empty portal.
 
 See [here](https://github.com/aodn/aodn-portal/wiki/Getting-Started) for instructions on how to administer and add data to your portal.
 
+## Common Problems
+
+### javax.naming.NameNotFoundException
+
+If you see the following error in catalina.out you have a problem in your configuration.  Please review the configuration instructions above.
+
+javax.naming.NameNotFoundException: Name [jdbc/aodnportal] is not bound in this Context. Unable to find [jdbc]
+
+
