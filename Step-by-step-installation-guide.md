@@ -6,15 +6,21 @@ This guide is under construction
 
 ### Java
 You will need the Sun JDK.  OpenJDK can cause problems. 
+
 Test your version with:
+
 $ java -version
 
 ### PostgreSQL
-Install PostgreSQL. e.g. $ sudo apt-get install postgresql
+Install PostgreSQL. 
+
+e.g. $ sudo apt-get install postgresql
 
 Create a database called aodn_portal.
+
 e.g. CREATE DATABASE aodn_portal;
 
 ### Tomcat
 Please download and install tomcat from here: http://tomcat.apache.org/download-70.cgi
+
 It is recommended that you _do not_ install tomcat using apt-get or yum.
