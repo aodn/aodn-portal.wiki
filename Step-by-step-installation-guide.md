@@ -57,4 +57,13 @@ Add the following elements:
 
 &lt;Resource name="jdbc/aodnportal" auth="Container" type="javax.sql.DataSource" driverClassName="org.postgresql.Driver" url="jdbc:postgresql://localhost:5432/aodn_portal" validationQuery="select version()" username="**XXXXX**" password="**XXXXX**" maxActive="20" maxIdle="10" maxWait="60" testOnBorrow="true" testWhileIdle="true" testOnReturn="true"/&gt;
 
- 
+
+### Test
+Point your browser at hostname:8080/aodn.
+
+You should see an empty portal.
+
+### Configuration
+
+See [here](https://github.com/aodn/aodn-portal/wiki/Getting-Started) for instructions on how to administer and add data to your portal.
+
