@@ -13,8 +13,7 @@ $ java -version
 Install PostgreSQL. e.g. $ sudo apt-get install postgresql
 
 Create a database called aodn_portal.
-# ALTER USER postgres with encrypted password 'postgres';
-CREATE DATABASE aodn_portal;
+e.g. CREATE DATABASE aodn_portal;
 
 ### Tomcat
 Please download and install tomcat from here: http://tomcat.apache.org/download-70.cgi
