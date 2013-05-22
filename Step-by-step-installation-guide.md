@@ -3,13 +3,14 @@
 This guide is under construction
 
 ## Prerequisites
+Make sure your package repositories are up to date `$ sudo apt-get update`
 
 ### Java
-You will need the Sun JDK.  OpenJDK can cause problems. 
-
 Test your version with:
 
 `$ java -version`
+
+Otherwise install via your package manager `$ sudo apt-get install java`
 
 ### PostgreSQL
 Install PostgreSQL. 
@@ -28,7 +29,15 @@ Log in to postgresql and set a password for the user
 
 `$ psql`
 
-`postgres# UPDATE USER aodn_portal WITH PASSWORD 'yourpassword';`
+`$ UPDATE USER aodn_portal WITH PASSWORD 'yourpassword';`
+
+#### PostgreSQL Configuration
+You will likely need to change the postgres configuration to allow the portal application user to be able to connect, we have example configuration files [here](https://github.com/aodn/aodn-portal-config/tree/master/postgresql). The [postgresql.conf](https://github.com/aodn/aodn-portal-config/blob/master/postgresql/postgresql.conf) file has not been modified from a standard install so all you're likely to need to do is ensure that in the [pg_hba.conf](https://github.com/aodn/aodn-portal-config/blob/master/postgresql/pg_hba.conf) file `host` and `hostssl` have `md5` as their method;
+
+```
+hostssl all             all             0.0.0.0/0               md5
+host    all             all             127.0.0.1/32            md5
+```
 
 ### Tomcat
 Please download and install tomcat from [here](http://tomcat.apache.org/download-70.cgi).
@@ -52,19 +61,19 @@ Tomcat should extract the war and create a directory called aodn.  If not, you w
 
 You will need to configure a few things before the portal will run correctly. Stop tomcat
 
-`$ sudo service tomcat6 stop`
+`$ sudo service tomcat7 stop`
 
-Firstly add a context.xml file to your Tomcat installation, grab the example [here](https://github.com/aodn/aodn-portal-config/blob/master/aodn.xml) and save it to `$CATALINA_HOME/conf/Catalina/localhost/aodn.xml` please note that the xml file must have the same basename as the war file, e.g. if you called it aodn.war then it should be aodn.xml
+Firstly add a context.xml file to your Tomcat installation, grab the example [here](https://github.com/aodn/aodn-portal-config/blob/master/portal/aodn.xml) and save it to `$CATALINA_HOME/conf/Catalina/localhost/aodn.xml` please note that the xml file must have the same basename as the war file, e.g. if you called it aodn.war then it should be aodn.xml
 
 Be sure to change the details in `Resource` element to match what you configured above for your database, if you have followed the instructions above verbatim you should only have to change the value for password.
 
-Start tomcat `$ sudo service tomcat6 start` and browse to hostname:8080/aodn if all has gone well you should have a portal instance load. If not see the Common Problems section.
+Start tomcat `$ sudo service tomcat7 start` and browse to hostname:8080/aodn if all has gone well you should have a portal instance load. If not see the Common Problems section.
 
 Now you can customise your portal. Stop Tomcat again
 
-`$ sudo service tomcat6 stop`
+`$ sudo service tomcat7 stop`
 
-Download a copy of a portal config file from [here](https://github.com/aodn/aodn-portal-config/blob/master/AodnPortalConfig.groovy).
+Download a copy of a portal config file from [here](https://github.com/aodn/aodn-portal-config/blob/master/portal/AodnPortalConfig.groovy).
 
 You can call it what you like but renaming to match you webapp name plus `PortalConfig` is a good idea, so for our example `AodnPortalConfig.groovy`.
 
@@ -84,7 +93,7 @@ Modify Aodn.groovy as appropriate.  You'll definitely need to change a couple of
 
 You may want to change `openIdProvider.url` the example configuration currently uses Google.
 
-Start Tomcat again `$ sudo tomcat6 start`
+Start Tomcat again `$ sudo tomcat7 start`
 
 Point your browser at http://hostname:8080/aodn
 
@@ -136,4 +145,10 @@ then you need to ensure that your external config has a matching name, in this e
 
 The portal application uses a tool called [database migration](http://grails.org/plugin/database-migration) which is a Grails plugin wrapper around [Liquibase](http://www.liquibase.org/) a tool to help manage database changes in applications. Occasionally when Tomcat is stopped and started a lot Liquibase struggles to clean up after itself and a lock requires manual release.
 
-### pg_hba.conf and postgresql.conf
+To release the lock you want to execute the following update statement, you might need to become the `postgres` user first;
+
+```
+$ sudo su - postgres
+$ psql
+$ UPDATE databasechangeloglock set locked = false, lockgranted = null, lockedby = null;
+```
