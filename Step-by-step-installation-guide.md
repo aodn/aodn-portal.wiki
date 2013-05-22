@@ -42,7 +42,7 @@ host    all             all             127.0.0.1/32            md5
 ### Tomcat
 Please download and install tomcat from [here](http://tomcat.apache.org/download-70.cgi).
 
-It is recommended that you _do not_ install tomcat using apt-get or yum. If you install tomcat using one of these package managers you may end up missing a jar needed by grails.
+It is recommended that you _do not_ install tomcat using `apt-get` or `yum`, there are known issues installing Tomcat from apt on Ubuntu Quantal. If you install tomcat using one of these package managers you may end up missing a jar needed by grails.
 
 Make sure Tomcat is running by pointing your browser at hostname:8080.  You should see a web page telling you that Tomcat is installed correctly.
 
@@ -67,7 +67,7 @@ Firstly add a context.xml file to your Tomcat installation, grab the example [he
 
 Be sure to change the details in `Resource` element to match what you configured above for your database, if you have followed the instructions above verbatim you should only have to change the value for password.
 
-Start tomcat `$ sudo service tomcat7 start` and browse to hostname:8080/aodn if all has gone well you should have a portal instance load. If not see the Common Problems section.
+Start tomcat `$ sudo service tomcat7 start` and browse to http://hostname:8080/aodn if all has gone well you should have a portal instance load. If not see the Common Problems section.
 
 Now you can customise your portal. Stop Tomcat again
 
