@@ -4,7 +4,7 @@ For configuring your portal please see the [AODN portal configuration repository
 
 ## Logging In
 
-If you have already registered with your OpenID provider click the **Log In** link at the top right hand corner of your portal, otherwise select the **Register** link.
+The portal uses OpenID to manage authentication of user accounts. The OpenID providers are specified in the portal configuration. By clicking the login link at the top right hand corner of your portal the user can select their OpenID provider.
 
 Once you have signed in, if you are the first person to have signed in you will automatically be an administrator, hopefully you are. Otherwise you will need an administrator to set you up with administrator permissions or have them step through this guide.
 
