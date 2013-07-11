@@ -16,8 +16,8 @@ See further down for a mockup of the new interface
 This feature will allow users to add datasets (ie layers) to the map for download as a zipped data bundle. The contents of the portal map will BE the contents of the download cart. In other words, the portal map will be a visualisation of the data to be downloaded. A list view will also be available. There will be a prominent download button on the map view. When the user clicks "download", the data represented on the map will be deliverd as a zip file. The data can be in three forms: 
 
 1. Non-gridded data (stored in a DB and served through geoserver). 
-2. Gridded data stored as NetCDF files and served through ncWMS and the AO-DAAC. 
-3. Additional data attached to the metadata.
+2. Gridded data (stored as NetCDF files and served through ncWMS and the AO-DAAC). 
+3. Additional data attached to the metadata (such as PDF and Excel files).
 
 Non-gridded data (such as time-series and profile data) will be available as either CSV, NetCDF, or KML.
 Gridded data will be available as either NetCDF, HDF, ASCII, or as a list of OPeNDAP URLs.  
