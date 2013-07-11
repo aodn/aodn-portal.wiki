@@ -1,7 +1,7 @@
 # Roadmap
 
 ## Product vision
-The AODN portal is a web application for finding and downloading geospatial data.  By the end of 2013 you will be able to download data in three easy steps:
+The AODN portal is a web application for finding and downloading geospatial data.  By the end of the 2013-2014 financial year you will be able to download data in three easy steps:
 
 1. You will find datasets by browsing classifications (such as parameter, location and organisation) in any order and in any combination.
 2. You will be able to refine and visualise the datasets that you have selected.  (eg. filter, aggregate, animate, and plot).
@@ -9,13 +9,16 @@ The AODN portal is a web application for finding and downloading geospatial data
 
 The user interface will be responsive, robust, and it will hide backend complexity from the user.  
 
-See below for a mockup of the new interface
+See further down for a mockup of the new interface
 
-
-## Features planned for completion by June 2013
 
 ### Download cart
-This feature will allow users to add datasets (ie layers) to the map for download as a zipped data bundle. The contents of the portal map will BE the contents of the download cart. In other words, the portal map will be a visualisation of the data to be downloaded. A list view will also be available. There will be a prominent download button on the map view. When the user clicks "download", the data represented on the map will be deliverd as a zip file. The data can be in three forms. 1. Data "attached" to the metadata record. 2. The data in the DB that sits behind the WMS layers. 3. AO-DAAC subsets/aggreagations
+This feature will allow users to add datasets (ie layers) to the map for download as a zipped data bundle. The contents of the portal map will BE the contents of the download cart. In other words, the portal map will be a visualisation of the data to be downloaded. A list view will also be available. There will be a prominent download button on the map view. When the user clicks "download", the data represented on the map will be deliverd as a zip file. The data can be in three forms. 1. Non-gridded data (stored in a DB and served through geoserver). 2. Gridded data stored as NetCDF files and served through ncWMS and the AO-DAAC. 3. Additional data attached to the metadata.
+
+Non-gridded data (such as time-series and profile data) will be available as either CSV, NetCDF, or KML.
+Gridded data will be available as either NetCDF, HDF, ASCII, or as a list of OPeNDAP URLs.  
+
+
 
 ### Faceted search
 The menu tree will be replaced with a faceted search.  Classifications will include parameter, organisation, instrument, location, and date.  Search results will appear to the left of the map.  If the user clicks on a search result, it will be added to the map.
@@ -23,8 +26,24 @@ The menu tree will be replaced with a faceted search.  Classifications will incl
 ### Subsetting and aggregation of gridded datasets
 The [AO-DAAC application](http://projects.arcs.org.au/trac/aodaac/) will be integrated into the portal. The AO-DAAC is an application developed by the CSIRO that subsets and aggregates gridded data, split across multiple files, into a single file for download.  It is a standalone application, but a tab will be added to the portal's right hand panel that will provide a graphical front end to the AO-DAAC API. This will be integrated with the enhancements to the download cart and animation features (see below).  
 
-### Layer filtering
-The user will be able to filter layers on the map. For example, the user may select to filter by year and profile number.  Filtering options will appear in the right hand panel under a "filter" tab.  The filtering options displayed will be configured in the admin interface.  In other words, an admin user will need to add the filterable fields for each layer.  The admin user will be able to select these fields from a list scanned from the server.
+### Data filtering
+Once users have added WMS representations of data collections to the map, they may want to download the data.  Users, however, will often not want to download all the data that is represented by a layer on the portal.  They will want to subset it first.  There are two types of data (gridded, and non-gridded) and these will be treated differently.
+
+#### Gridded Data
+In the case of IMOS at least, gridded data is served through ncWMS.  Behind the scenes it is stored in NetCDF files.  ncWMS allows the data to be visualised and animated in the portal.  Subsetting is made possible by the AODAAC.  The AODAAC also allows subsetted data that spans more than one file to be aggregated into a single file and returned to the user.  In other words, the user can specify a space/time region to be visualised through animation, and then downloaded as a single netCDF or HDF file containing data only from the space/time region of interest.  Both the animation and aggregation features already exist, but these will be merged into a single feature with a single user interface.
+
+Two workflows should be possible to access gridded data. The user will search and find datasets of interest. 
+
+In one option the user will go to the map to have a first look at the data and use the map to display the data. Then if the data is of interest, the user will want to download it.
+
+In the second option, the user has found the appropriate product, he does not need to visualise it, he just need to request the data to download.  
+
+
+#### Non-gridded Data
+In the case of IMOS, non-gridded data is again stored as NetCDF files.  This data will be harvested into a relational database and served through GeoServer as WMS layers.  GeoServer also supports WFS.  Using CQL queries sent to GeoServer, the portal will allow the user to visually filter non-gridded data on the map and then download the underlying data from the database.  The data will be downloadable in a variety of data formats (see next section).  
+
+In the case of Argo data, there will be two different views. The first one will represent the last location of the floats on the map. The other view will contain all the data for all the parameters and all the profiles. A mapping between the two views will be necessary as when you are filtering the map you will want to download the corresponding data. This type of configuration will be needed for most IMOS datasets (profile data like Argo or XBT and also timeseries like moorings or ships data)
+
 
 ### Data filtering
 If the user clicks the download button, the filters applied to the layers will be applied to the data itself (ie. the database that sits behind the WMS layer). This will allow the user to download data from the database as either CSV or KML.  If the data was harvested from NetCDF files, there will be an option to download a list of OPeNDAP URLs (which will be useful for large datasets). 
