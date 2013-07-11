@@ -23,12 +23,14 @@ Gridded data will be available as either NetCDF, HDF, ASCII, or as a list of OPe
 Once users have added WMS representations of data collections to the map, they may want to download the data.  Users, however, will often not want to download all the data that is represented by a layer on the portal.  They will want to subset it first.  There are two types of data (gridded, and non-gridded) and these will be treated differently.
 
 **Gridded Data**
+
 The [AO-DAAC application](http://projects.arcs.org.au/trac/aodaac/) is an application developed by the CSIRO that subsets and aggregates gridded data, split across multiple files, into a single file for download.  It is a standalone application, but a tab will be added to the portal's right hand panel that will provide a graphical front end to the AO-DAAC API. This will be integrated with the enhancements to the download cart and animation features. 
 
 In the case of IMOS at least, gridded data is served through ncWMS.  Behind the scenes it is stored in NetCDF files.  ncWMS allows the data to be visualised and animated in the portal.  Subsetting is made possible by the AODAAC.  The AODAAC also allows subsetted data that spans more than one file to be aggregated into a single file and returned to the user.  In other words, the user can specify a space/time region to be visualised through animation, and then downloaded as a single netCDF or HDF file containing data only from the space/time region of interest.  Both the animation and aggregation features already exist, but these will be merged into a single feature with a single user interface.
 
 
 **Non-gridded Data**
+
 In the case of IMOS, non-gridded data is again stored as NetCDF files.  This data will be harvested into a relational database and served through GeoServer as WMS layers.  GeoServer also supports WFS.  Using CQL queries sent to GeoServer, the portal will allow the user to visually filter non-gridded data on the map and then download the underlying data from the database.  The data will be downloadable in a variety of data formats (see next section).  
 
 In the case of Argo data, there will be two different views. The first one will represent the last location of the floats on the map. The other view will contain all the data for all the parameters and all the profiles. A mapping between the two views will be necessary as when you are filtering the map you will want to download the corresponding data. This type of configuration will be needed for most IMOS datasets (profile data like Argo or XBT and also timeseries like moorings or ships data)
