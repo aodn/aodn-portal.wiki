@@ -45,11 +45,7 @@ Once the data collections have been narrowed down using the faceted search, they
 
 Rather than a line of text (as shown above) individual search results in the list could be formatted to look like a carsales search result.  Perhaps something like this:
 
-
-
-
-
-
+![Search result](https://sites.google.com/site/emiiscrumwhiteboard/product-vision/search%20results%20mockup.png?attredirects=0)
 
 At a minimum, the facets (ie the classifications by which the list can be filtered) will include:
 * Parameter
