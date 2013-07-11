@@ -35,6 +35,7 @@ In the case of IMOS, non-gridded data is again stored as NetCDF files.  This dat
 
 In the case of Argo data, there will be two different views. The first one will represent the last location of the floats on the map. The other view will contain all the data for all the parameters and all the profiles. A mapping between the two views will be necessary as when you are filtering the map you will want to download the corresponding data. This type of configuration will be needed for most IMOS datasets (profile data like Argo or XBT and also timeseries like moorings or ships data)
 
+![Filter](https://sites.google.com/site/emiiscrumwhiteboard/_/rsrc/1360285148967/product-vision/C%20-%20Step%202.png)
 
 ### Faceted search
 Portal users find it difficult to get the data they are interested in from the portal.  Part of the problem is the difficulty in finding the data.  Finding data is particularly difficult in the AODN portal because the menu tree is so large, and because it’s ordered at the top level by organisation.  Most users don’t care about the organisation and find it an annoying place to start.  Some datasets (such as ALA) are so large that they cannot even be added to the menu tree.  The faceted search will help solve these problems.  The faceted search will give the user  more opportunity to examine the layers (not only by organisation). Several views will be presented at the same time, the user will be able to refine and expand the different searching elements.
