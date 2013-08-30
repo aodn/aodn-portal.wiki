@@ -52,7 +52,11 @@ Once the data collections have been narrowed down using the faceted search, they
 
 Rather than a line of text (as shown above) individual search results in the list could be formatted to look like a carsales search result.  Perhaps something like this:
 
-![Result](https://sites.google.com/site/emiiscrumwhiteboard/_/rsrc/1360285148967/product-vision/search%20results%20mockup.png)
+![Result](https://sites.google.com/site/emiiscrumwhiteboard/_/rsrc/1360285148967/product-vision/search%20results%20mockup%20plus.png)
+
+The view button has the dual purpose of adding to the map/cart. If the result is already on the map the add symbol will be removed and it will look like this:
+
+![Result](https://sites.google.com/site/emiiscrumwhiteboard/_/rsrc/1360285148967/product-vision/search%20results%20mockup%20no%20plus.png)
 
 At a minimum, the facets (ie the classifications by which the list can be filtered) will include:
 * Parameter
