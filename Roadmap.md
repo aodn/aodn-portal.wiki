@@ -98,4 +98,7 @@ Visualise and subset selected collections.  For example, select data from a part
 
 
 Download the subsetted data (shown on the map) in any format.
-![Download](https://sites.google.com/site/emiiscrumwhiteboard/_/rsrc/1360285171785/product-vision/D%20-%20Step%203.png)
+![Download](https://sites.google.com/site/emiiscrumwhiteboard/_/rsrc/1360285148967/product-vision/dwonload%20mockup.jpg)
+
+
+
