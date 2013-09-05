@@ -1,11 +1,11 @@
 # Roadmap
 
 ## Product vision
-The AODN portal is a web application for finding and downloading geospatial data.  By the end of the 2013-2014 financial year you will be able to download data in three easy steps:
+The AODN portal is a web application for finding and downloading geospatial data.  We are making changes that will enable you to download data in three easy steps:
 
 1. You will find datasets by browsing classifications (such as parameter, location and organisation) in any order and in any combination.
 2. You will be able to refine and visualise the datasets that you have selected.  (eg. filter, aggregate, animate, and plot).
-3. You will download your data bundle with a single click.  The download button will be clear and inviting.
+3. You will download your data with a single click.  The download button will be clear and obvious.
 
 The user interface will be responsive, robust, and it will hide backend complexity from the user.  
 
@@ -13,9 +13,9 @@ See further down for a mockup of the new interface
 
 
 ### Download cart
-This feature will allow users to add datasets (ie layers) to the map for download as a zipped data bundle. The contents of the portal map will BE the contents of the download cart. In other words, the portal map will be a visualisation of the data to be downloaded. A list view will also be available. There will be a prominent download button on the map view. When the user clicks "download", the data represented on the map will be deliverd as a zip file. The data can be in three forms: 
+This feature will allow users to add data collections to the map for viewing, filtering, and download. The contents of the portal map will BE the contents of the download cart. In other words, the portal map will be a visualisation of the data to be downloaded. A list view will also be available. There will be a prominent download button on the map view. The data can be in three forms: 
 
-1. Non-gridded data (stored in a DB and served through geoserver). 
+1. Non-gridded data (stored in a DB and served through WMS/WFS). 
 2. Gridded data (stored as NetCDF files and served through ncWMS and the AO-DAAC). 
 3. Additional data attached to the metadata (such as PDF and Excel files).
 
@@ -28,7 +28,7 @@ Once users have added WMS representations of data collections to the map, they m
 
 **Gridded Data**
 
-The [AO-DAAC application](http://projects.arcs.org.au/trac/aodaac/) is an application developed by the CSIRO that subsets and aggregates gridded data, split across multiple files, into a single file for download.  It is a standalone application, but a tab will be added to the portal's right hand panel that will provide a graphical front end to the AO-DAAC API. This will be integrated with the enhancements to the download cart and animation features. 
+The [AO-DAAC application](http://projects.arcs.org.au/trac/aodaac/) is an application developed by the CSIRO that subsets and aggregates gridded data, split across multiple files, into a single file for download.  It is a standalone application, but a tab will be added to the portal's right hand panel that will provide a graphical front end to the AO-DAAC API. This will be integrated with the enhancements to the download and animation features. 
 
 In the case of IMOS at least, gridded data is served through ncWMS.  Behind the scenes it is stored in NetCDF files.  ncWMS allows the data to be visualised and animated in the portal.  Subsetting is made possible by the AODAAC.  The AODAAC also allows subsetted data that spans more than one file to be aggregated into a single file and returned to the user.  In other words, the user can specify a space/time region to be visualised through animation, and then downloaded as a single netCDF or HDF file containing data only from the space/time region of interest.  Both the animation and aggregation features already exist, but these will be merged into a single feature with a single user interface.
 
