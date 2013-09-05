@@ -12,7 +12,7 @@ The user interface will be responsive, robust, and it will hide backend complexi
 See further down for a mockup of the new interface
 
 
-### Download cart
+### Download 
 This feature will allow users to add data collections to the map for viewing, filtering, and download. The contents of the portal map will BE the contents of the download cart. In other words, the portal map will be a visualisation of the data to be downloaded. A list view will also be available. There will be a prominent download button on the map view. The data can be in three forms: 
 
 1. Non-gridded data (stored in a DB and served through WMS/WFS). 
