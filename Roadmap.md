@@ -85,9 +85,6 @@ At the back end it works exactly the same way as the existing portal search.  ie
 
 ### Mockup of New Interface
 
-Landing page
-![Home](https://sites.google.com/site/emiiscrumwhiteboard/_/rsrc/1360285101324/product-vision/A%20-%20Welcome.png)
-
 
 Search for collections using facets such as parameter, location, platform, organisation etc. Search results appear in the middle.
 ![Search](https://sites.google.com/site/emiiscrumwhiteboard/_/rsrc/1360285134457/product-vision/B%20-%20Step%201.png)
