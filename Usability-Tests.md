@@ -154,6 +154,8 @@ your permission to record you.
 
 Do you have any questions before we begin?
 
+## START RECORDING
+
 Before we look at the web app, I’d like to ask you
 just a few quick questions. First, what’s your
 occupation?
