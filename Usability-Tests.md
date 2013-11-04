@@ -93,6 +93,7 @@ Pete also got tripped up by the distinction between sea surface temperature and 
 [Dan Fauehauf](http://www.youtube.com/watch?v=zwDtwaEMIlQ)
 
 This is the first usability test.  It's a dress rehearsal for the usability tests to come.
+
 n.b. Something went wrong with the recording at the seven and a half minute mark (about 30 seconds were lost).  It also truncated the last minute or so.
 
 Notes:
