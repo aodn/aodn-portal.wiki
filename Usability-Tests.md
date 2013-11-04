@@ -87,6 +87,8 @@ We need more usability improvements yet, but we should feel pretty happy with ou
 
 The obvious usability issue here was that Pete couldn't figure out how to change the spatial extent on step 2.  He got there in the end - but it was quite a challenge! 
 
+Pete also got tripped up by the distinction between sea surface temperature and skin temperature. But he figured it out - with a small prompt.  Perhaps this is just a "kayak" problem. We'll find out after more tests.
+
 # Test 1 - 29th October 2013
 [Dan Fauehauf](http://www.youtube.com/watch?v=zwDtwaEMIlQ)
 
