@@ -96,9 +96,8 @@ This is the first usability test.  It's a dress rehearsal for the usability test
 
 n.b. Something went wrong with the recording at the seven and a half minute mark (about 30 seconds were lost).  It also truncated the last minute or so.
 
-Notes:
-1. Dan had trouble when he tried to download a file and it temporarily took him to a new tab. 
-2. Dan struggled to find "oxygen" in the list of parameters - even though it was third in the list. 
+* Dan had trouble when he tried to download a file and it temporarily took him to a new tab. 
+* Dan struggled to find "oxygen" in the list of parameters - even though it was third in the list. 
 
 # Script
 
