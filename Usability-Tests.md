@@ -78,8 +78,14 @@ was, consider what else might end up being de-emphasized as a result.
 # Test 3 - 1st November 2013
 [Kristina Patterson](http://www.youtube.com/watch?v=GLbhouxwSgI)
 
+This test went remarkably smoothly for someone who's never seen the 123 portal before.  Kristina stumbled slightly at the same point as Pete Struton (the spatial extent), but, unlike Pete, she figured it out quite quickly.  She even said something like "Oh .. the the map is the subset" :-) 
+
+We need more usability improvements yet, but we should feel pretty happy with ourselves that at least one user found it easy to use.  Especially as it's only the first round of usability testing.
+
 # Test 2 - 31st October 2013
 [Pete Struton](http://www.youtube.com/watch?v=wlt3znwx4r4)
+
+The obvious usability issue here was that Pete couldn't figure out how to change the spatial extent on step 2.  He got there in the end - but it was quite a challenge! 
 
 # Test 1 - 29th October 2013
 [Dan Fauehauf](http://www.youtube.com/watch?v=zwDtwaEMIlQ)
@@ -210,4 +216,3 @@ So what would you do?
 Well, which one do you think you’d click on?
 
 Why don’t you go ahead and do it? 
-
