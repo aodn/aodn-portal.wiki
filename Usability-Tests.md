@@ -8,7 +8,7 @@ For those of you reviewing the usability tests I recommend considering the advic
 
 Here’s the best advice I can give you about deciding what to fix—and what not to.
 
-Ignore “kayak” problems. In any test, you’re likely to see several cases
+**Ignore “kayak” problems.** In any test, you’re likely to see several cases
 where users will go astray momentarily but manage to get back on track
 almost immediately without any help. It’s kind of like rolling over in a kayak;
 as long as the kayak rights itself quickly enough, it’s all part of the so-called
@@ -34,36 +34,36 @@ You may be thinking “Well, why not just put it in both categories?” In gener
 for things to “live” in only one place in a hierarchy, with a prominent “see also” crosslink in
 any other places where people are likely to look for them.
 
-Resist the impulse to add things. When it’s obvious in testing that users
+**Resist the impulse to add things.** When it’s obvious in testing that users
 aren’t getting something, most people’s first reaction is to add something, like
 an explanation or some instructions. 
 
 Very often, the right solution is to take something (or things) away that are
 obscuring the meaning, rather than adding yet another distraction.
 
-Take “new feature” requests with a grain of salt. People will often say, “I’d
+**Take “new feature” requests with a grain of salt**. People will often say, “I’d
 like it better if it could do x.” It always pays to be suspicious of these requests for
 new features. If you probe deeper, it often turns out that they already have a
 perfectly fine source for x and wouldn’t be likely to switch; they’re just telling
 you what they like.
 
-Grab the low-hanging fruit. The main thing you’re looking for in each round
+**Grab the low-hanging fruit.** The main thing you’re looking for in each round
 of testing is the big, cheap wins. These fall into two categories:
 
-Head slappers. These are the surprises that show up
+_**Head slappers.**_ These are the surprises that show up
 during testing where the problem and the solution
 were obvious to everyone the moment they saw the
 first user try to muddle through. These are like found
 money, and you should fix them right away.
 
-Cheap hits. Also try to implement any changes that
+_**Cheap hits.**_ Also try to implement any changes that
 (a) require almost no effort, or (b) require a little
 effort but are highly visible.
 
 And finally, there’s one last piece of advice about “making changes” that deserves
 its own section:
 
-Don’t throw the baby out with the dishes
+**Don’t throw the baby out with the dishes**
 Like any good design, successful Web pages are usually a delicate balance, and
 it’s important to keep in mind that even a minor change can have a major impact.
 Sometimes the real challenge isn’t fixing the problems you find—it’s fixing them
