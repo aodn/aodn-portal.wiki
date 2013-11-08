@@ -79,6 +79,7 @@ was, consider what else might end up being de-emphasized as a result.
 [Kerrie Swadling](http://www.youtube.com/watch?v=8yJibJJ6m-M)
 
 Kerrie hit a few technical problems but otherwise got what she wanted.  There were a few interesting moments however:
+
 1. Kerrie said her first instinct was to draw a box on Step 2.  This has happened on all tests so far (apart from Dan who had seen it before).  She didn't get stuck here though.
 2. Poorly performing ncWMS layers were a big problem.
 3. Kerrie got a bit sidetracked when she clicked "more" on Step 1 and it took her to geonetwork.  The "more" buttons should show the rest of the abstract (with a "less").
