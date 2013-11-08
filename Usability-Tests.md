@@ -75,6 +75,17 @@ was, consider what else might end up being de-emphasized as a result.
 
 ## Usability Tests
 
+# Test 4 - 8th November 2013
+[Kerrie Swadlin](http://www.youtube.com/watch?v=8yJibJJ6m-M)
+Kerrie hit a few technical problems but otherwise got what she wanted.  There were a few interesting moments however:
+1. Kerrie said her first instinct was to draw a box on Step 2.  This has happened on all tests so far (apart from Dan who had seen it before).  She didn't get stuck here though.
+2. Poorly performing ncWMS layers were a big problem.
+3. Kerrie got a bit sidetracked when she clicked "more" on Step 1 and it took her to geonetwork.  The "more" buttons should show the rest of the abstract (with a "less").
+4. It took Kerrie a while to figure out how to subset CPR by date but seemed happy with it after she found out that the CSV file contains multiple voyages. Pity there was a stack trace in the file rather than data :-(
+5. Kerrie thought the progress bar looked like buttons.  We went to some trouble to make them NOT look like buttons - so this was disappointing.  It didn't affect her though - so I think we can leave this for now.
+6. When she first arrived at Step 2 and was looking at the subset tab she looked closely at the opacity slider and the transect graphing.  This was distraction. The opacity slider would be better off in the styles tab, and the transect graphing would be better off somewhere else too.  But she got passed it so we can call it a "kayak" problem for now.
+
+
 # Test 3 - 1st November 2013
 [Kristina Patterson](http://www.youtube.com/watch?v=GLbhouxwSgI)
 
