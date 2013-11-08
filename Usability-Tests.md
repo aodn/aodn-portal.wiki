@@ -85,7 +85,7 @@ Kerrie hit a few technical problems but otherwise got what she wanted.  There we
 3. Kerrie got a bit sidetracked when she clicked "more" on Step 1 and it took her to geonetwork.  The "more" buttons should show the rest of the abstract (with a "less").
 4. It took Kerrie a while to figure out how to subset CPR by date, but she seemed happy with it after she found out that the CSV file contains multiple voyages. This seemed to be something she really wanted, and she said it was a big step forward.  Pity there was a stack trace in the file rather than data :-(  
 5. Kerrie thought the progress bar looked like buttons.  We went to some trouble to make them NOT look like buttons - so this was disappointing.  It didn't affect her though - so I think we can leave this for now.
-6. When she first arrived at Step 2 and was looking at the subset tab she looked closely at the opacity slider and the transect graphing.  This was a distraction. The opacity slider would be better off in the styles tab, and the transect graphing would be better off somewhere else too.  It's sort of a "kayak" issue but subsetting is the most difficult step so I think we should fix this to make the UI as simple as possible.
+6. When she first arrived at Step 2 and was looking at the subset tab she looked closely at the opacity slider and the transect graphing.  This was a distraction. The opacity slider would be better off in the styles tab, and the transect graphing would be better off somewhere else too.  It's sort of a "kayak" issue but subsetting is the most difficult step so I think we should simplify the UI as much as possible.
 
 
 # Test 3 - 1st November 2013
