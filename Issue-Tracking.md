@@ -24,5 +24,5 @@ GitHub automatically closes issues that have a commit on the master branch that 
 
 If you are the creator of an issue or are following it, you will be notified when the issue has been closed. The issue status being closed does not necessarily mean that the fix is visible in the released portal, only that the fix is currently on the master branch. Where possible we endeavour not to use comments that result in issues being automatically closed. Again, post a comment against the issue and ask for its status if you have any questions.
 
-# The 'wrong repository' Label
+## The 'wrong repository' Label
 Occasionally users may experience an issue with portal and report it but the issue may not actually be within portal code itself. This is because portal integrates with many other systems. If this is the case the issue may be tagged with the `wrong repository` label for example [this list](https://github.com/aodn/aodn-portal/issues?labels=wrong+repository&page=1). These issues are still important to portal working effectively and will go through a triage process before being included in an iteration.
