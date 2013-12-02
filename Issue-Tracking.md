@@ -5,7 +5,9 @@ In case it has not been made clear we track our issues via GitHub [here](https:/
 Anyone with a GitHub account can create an issue. If the issue is considered a bug, please add the bug label. When creating an issue, where possible please report it in the following format to make it easy for the developers to resolve;
 
 **Steps To Repeat**
+
 **What I Expected To Happen**
+
 **What Actually Happened**
 
 This format is taken from http://www.joelonsoftware.com/articles/fog0000000029.html reporting bugs like this makes it infinitely easier for developers to resolve them. [Here](https://github.com/aodn/aodn-portal/search?q=steps+to+repeat&ref=cmdform&type=Issues) are some examples within our [issues](https://github.com/aodn/aodn-portal/search?q=steps+to+repeat&ref=cmdform&type=Issues).
