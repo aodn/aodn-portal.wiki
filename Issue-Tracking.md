@@ -10,7 +10,7 @@ Anyone with a GitHub account can create an issue. If the issue is considered a b
 
 **What Actually Happened**
 
-This format is taken from http://www.joelonsoftware.com/articles/fog0000000029.html reporting bugs like this makes it infinitely easier for developers to resolve them. [Here](https://github.com/aodn/aodn-portal/search?q=steps+to+repeat&ref=cmdform&type=Issues) are some examples within our [issues](https://github.com/aodn/aodn-portal/search?q=steps+to+repeat&ref=cmdform&type=Issues).
+This format is taken from http://www.joelonsoftware.com/articles/fog0000000029.html. Reporting bugs like this makes it infinitely easier for developers to resolve them. [Here](https://github.com/aodn/aodn-portal/search?q=steps+to+repeat&ref=cmdform&type=Issues) are some examples within our [issues](https://github.com/aodn/aodn-portal/search?q=steps+to+repeat&ref=cmdform&type=Issues).
 
 # How Are Issues Handled?
 Where possible we attempt to resolve [bug issues](https://github.com/aodn/aodn-portal/issues?labels=bug&page=1&state=open) that existed at the start of an iteration within that iteration, our iterations are generally two weeks long. Issues deemed critical by the team may be resolved before the end of the iteration via a patch release.
