@@ -5,7 +5,7 @@ In case it has not been made clear we track our issues via GitHub [here](https:/
 Anyone with a GitHub account can create an issue. An issue should be given either a *bug* label or a *enhancement* label when it is created.
 
 ## What is a bug?
-A bugs is when a feature of the Portal does not behave the way it was designed. When adding an issue which is a bug please add the *bug* label. Where possible please create the issue with this template:
+A bug is when a feature of the Portal does not behave the way it was designed. When adding an issue which is a bug please add the *bug* label. Where possible please create the issue with this template:
 
 **Steps To Repeat**
 
