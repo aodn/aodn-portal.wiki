@@ -82,7 +82,7 @@ Use case 5: User performs a basic search with no criteria, selects CARS weekly t
 
 List of current portal config (tables within current portal database) and migration information to move to a stateless portal stack:
 * aodaac_job: Contains a record of aodaac jobs run in the portal and can be removed.
-* aodaac_id: Contains the product ids of aodaac layers configured in the portal. Move to metadata record.
+* aodaac_product_link: Contains the product ids of aodaac layers configured in the portal. Move to metadata record.
 * config: Single row configuration - move to separate config file.
 * config_layer: Empty table, delete.
 * database_changelog_lock: Liquibase injections no longer required without portal db, delete.
