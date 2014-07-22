@@ -78,6 +78,11 @@ Refer [Apache Lucene Faceted Search User's Guide] - this guide is for 4.1.0 - it
 Proposed New Functionailty
 ==========================
 
+Overview
+--------
+
+![Vocab Extract](images/vocabextract.png)
+
 Option 1 - Schema specific classification
 -----------------------------------------
 
