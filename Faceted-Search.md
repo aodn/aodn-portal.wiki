@@ -132,6 +132,10 @@ Return included subtree results in response as requested (LuceneSearcher)
 
 Make use of drilldown parameters in search request to do drilldowns (LuceneSearcher)
 
+Add classification logic to index-fields.xsl 
+
+Update search summary config to include required dimensions
+
 Option 2 - Schema independent classification
 --------------------------------------------
 
@@ -174,6 +178,10 @@ Index term classifications as lucene catageories when indexing term (SearchManag
 Return included subtree results in response as requested (LuceneSearcher)
 
 Make use of drilldown parameters in search request to do drilldowns (LuceneSearcher)
+
+Write required classifiers
+
+Configure indexing of classifications and returned summary
 
 Search Request
 --------------
