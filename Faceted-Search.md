@@ -99,7 +99,7 @@ Faceted search/Drilldown
 Option 1 - Schema specific classification
 -----------------------------------------
 
-*** Lucene Index Configuration ***
+### Lucene Index Configuration
 
 Add support for indexing category paths. In particular, support the indexing of category paths added to indexing documents created by a schema's index-fields.xsl stylesheet
 
@@ -143,7 +143,7 @@ e.g.
 
 http://vocab.aodn.org.au/aodn/def/Platform/Instance/65
 
-*** Faceted Search Configuration ***
+### Faceted Search Configuration
 
 ```
 <def>
@@ -165,7 +165,7 @@ http://vocab.aodn.org.au/aodn/def/Platform/Instance/65
 
 ```
 
-*** Anticipated Changes ***
+### Anticipated Changes
 
 Add support for looking up term classfications (ThesaurusManager?)
 
