@@ -81,17 +81,27 @@ Proposed New Functionailty
 Overview
 --------
 
+Vocab Extract
+--------------
+
 ![Vocab Extract](images/vocabextract.png)
+
+Classification Indexing
+-----------------------
+
+![Vocab Extract](images/classificationindexing.png)
+
+Faceted search/Drilldown
+------------------------
+
+![Vocab Extract](images/facetedsearch.png)
 
 Option 1 - Schema specific classification
 -----------------------------------------
 
-
 *** Lucene Index Configuration ***
 
-
 Add support for indexing category paths. In particular, support the indexing of category paths added to indexing documents created by a schema's index-fields.xsl stylesheet
-
 
 ```
 <FacetField dimension="Platform">
