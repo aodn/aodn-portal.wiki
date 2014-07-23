@@ -110,7 +110,7 @@ Add support for indexing category paths. In particular, support the indexing of 
 </FacetField>
 ```
 
-*** Faceted Search Configuration ***
+### Faceted Search Configuration
 
 Add support for a dimension summary
 
@@ -122,7 +122,7 @@ Add support for a dimension summary
 </hits>
 ```
 
-*** Anticipated Changes ***
+### Anticipated Changes
 
 Add support for looking up term classfications (ThesaurusManager?)
 
@@ -135,7 +135,7 @@ Make use of drilldown parameters in search request to do drilldowns (LuceneSearc
 Option 2 - Schema independent classification
 --------------------------------------------
 
-*** Lucene Index Configuration ***
+### Lucene Index Configuration
 
 Index term uri's in lucene index using existing indexing functionality
 
