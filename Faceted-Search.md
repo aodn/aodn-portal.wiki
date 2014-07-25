@@ -108,12 +108,16 @@ http://vocab.aodn.org.au/aodn/def/Platform/Instance/65
 
 ```
 <def>
-  <hits>
-    <dimension name="Platform" indexKey="platform" classifier="platform" maxDrilldownDepth="2"/>
-    <dimension name="Parameter" indexKey="parameter" classifier="parameter"/>
-  </hits>
   ...
+  <hierarchical>
+    <item name="Platform" dimensionName="Platform" maxDrilldownDepth="2"/>
+    <item name="Parameter" dimensionName="Parameter"/>
+  </hierarchical>
 </def>
+<dimensions>
+  <dimension name="Platform" indexKey="platform" classifier="platform"/>
+  <dimension name="Parameter" indexKey="parameter" classifier="parameter"/>
+</dimensions>
 <classifiers>
   <classifier name="platform" class="au.org.emii.geonetwork.classifier.Platform">
     <param name="conceptSchema" type="java.lang.String" value="http://environment.data.gov.au/aodn/def/Platform"/>
