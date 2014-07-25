@@ -219,6 +219,8 @@ CSW support -> no idea whether this can be fitted to csw - a geonetwork extensio
 
 GeoNetwork Client interface - hierarchical facets should be supported in GeoNetwork UI as well
 
+Forward fit to GeoNetwork development branch
+
 
 [GeoNetwork Lucene Index configuration]:http://geonetwork-opensource.org/manuals/trunk/eng/users/admin/advanced-configuration/index.html#lucene-configuration
 [GeoNetwork Faceted Search configuration]:http://geonetwork-opensource.org/manuals/trunk/eng/users/admin/advanced-configuration/index.html#faceted-search-configuration
