@@ -165,13 +165,13 @@ Search response
 <?xml version="1.0" encoding="UTF-8"?>
 <response from="1" to="7" selected="0">
   <summary count="7" type="local">
-    <dimension name="Platform">
+    <dimension count="7" name="Platform">
       <category count="7" name="Ship">
           <category count="3" name="L'Astrolabe"/>
           <category count="4" name="Aurora Australis"/>
       </category>
     </dimension>
-    <dimension name="Parameter">
+    <dimension count="3" name="Parameter">
       <category count="3" name="Biotic taxonomic identification" />
       <category count="3" name="Abundance of biota" />
       <category count="1" name="Total alkalinity per unit mass of the water body" />
@@ -187,7 +187,7 @@ Search response
       <category count="1" name="Concentration of oxygen {O2} per unit volume of the water body" />
       <category count="1" name="Practical salinity of the water body" />
     </dimension>
-    <dimension name="Organisation">
+    <dimension count="5" name="Organisation">
       <category count="5" name="CSIRO Division of Marine and Atmospheric Research - Hobart" />
       <category count="2" name="CSIRO Division of Marine and Atmospheric Research - Dutton Park" />
     </dimension>
