@@ -110,8 +110,8 @@ http://vocab.aodn.org.au/aodn/def/Platform/Instance/65
 <def>
   ...
   <hierarchical>
-    <item name="Platform" dimensionName="Platform" maxDrilldownDepth="2"/>
-    <item name="Parameter" dimensionName="Parameter"/>
+    <dimension name="Platform" maxDrilldownDepth="2"/>
+    <dimension name="Parameter"/>
   </hierarchical>
 </def>
 <dimensions>
