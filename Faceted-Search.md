@@ -96,49 +96,6 @@ Faceted search/Drilldown
 
 ![Vocab Extract](images/facetedsearch.png)
 
-Option 1 - Schema specific classification
------------------------------------------
-
-### Lucene Index Configuration
-
-Add support for indexing category paths. In particular, support the indexing of category paths added to indexing documents created by a schema's index-fields.xsl stylesheet
-
-```
-<FacetField dimension="Platform">
-  <Category>Ship</Category>
-  <Category>L'Astrolabe</Category>
-</FacetField>
-```
-
-### Faceted Search Configuration
-
-Add support for a dimension summary
-
-```
-<hits>
-  <item ...>
-  <dimension name="Platform" maxDrilldownDepth="2"/>
-  <dimension name="Parameter"/>
-</hits>
-```
-
-### Anticipated Changes
-
-Add support for looking up term classfications (ThesaurusManager?)
-
-Add FacetFields as categories (SearchManager)
-
-Return included subtree results in response as requested (LuceneSearcher)
-
-Make use of drilldown parameters in search request to do drilldowns (LuceneSearcher)
-
-Add classification logic to index-fields.xsl 
-
-Update search summary config to include required dimensions
-
-Option 2 - Schema independent classification
---------------------------------------------
-
 ### Lucene Index Configuration
 
 Index term uri's in lucene index using existing indexing functionality
