@@ -112,11 +112,13 @@ http://vocab.aodn.org.au/aodn/def/Platform/Instance/65
   <hierarchical>
     <dimension name="Platform" maxDrilldownDepth="2"/>
     <dimension name="Parameter"/>
+    <dimension name="keywords"/>
   </hierarchical>
 </def>
 <dimensions>
   <dimension name="Platform" indexKey="platform" classifier="platform"/>
   <dimension name="Parameter" indexKey="parameter" classifier="parameter"/>
+  <dimension name="keywords" indexKey="keyword" categoryName="keyword"/>
 </dimensions>
 <classifiers>
   <classifier name="platform" class="au.org.emii.geonetwork.classifier.Platform">
