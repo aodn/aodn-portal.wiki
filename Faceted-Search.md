@@ -110,15 +110,15 @@ http://vocab.aodn.org.au/aodn/def/Platform/Instance/65
 <def>
   ...
   <hierarchical>
-    <dimension name="Platform" maxDrilldownDepth="2"/>
-    <dimension name="Parameter"/>
-    <dimension name="keywords"/>
+    <dimension name="Platform" max="10" maxDrilldownDepth="2"/>
+    <dimension name="Parameter" max="10"/>
+    <dimension name="Organisation" sortBy="count" max="10" />
   </hierarchical>
 </def>
 <dimensions>
   <dimension name="Platform" indexKey="platform" classifier="platform"/>
   <dimension name="Parameter" indexKey="parameter" classifier="parameter"/>
-  <dimension name="keywords" indexKey="keyword" categoryName="keyword"/>
+  <dimension name="Organisation" indexKey="organisation"/>
 </dimensions>
 <classifiers>
   <classifier name="platform" class="au.org.emii.geonetwork.classifier.Platform">
