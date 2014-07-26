@@ -116,20 +116,15 @@ http://vocab.aodn.org.au/aodn/def/Platform/Instance/65
   </hierarchical>
 </def>
 <dimensions>
-  <dimension name="Platform" indexKey="platform" classifier="platform"/>
-  <dimension name="Parameter" indexKey="parameter" classifier="parameter"/>
-  <dimension name="Organisation" indexKey="organisation"/>
-</dimensions>
-<classifiers>
-  <classifier name="platform" class="au.org.emii.geonetwork.classifier.Platform">
+  <dimension name="Platform" indexKey="platform" classifier="au.org.emii.geonetwork.classifier.Platform">
     <param name="conceptSchema" type="java.lang.String" value="http://environment.data.gov.au/aodn/def/Platform"/>
     <param name="classificationSchema" type="java.lang.String" value="http://vocab.aodn.org.au/PlatformClassificationScheme/SchemeNumber1"/>
-  </classifier>
-  <classifier name="parameter" class="org.fao.geonet.kernel.search.classifier.Broader">
+  </dimension>
+  <dimension name="Parameter" indexKey="parameter" classifier="org.fao.geonet.kernel.search.classifier.Broader">
     <param name="conceptSchema" type="java.lang.String" value="http://environment.data.gov.au/aodn/def/Parameter"/>
-  </classifier>
-</classifiers>
-
+  </dimension>
+  <dimension name="Organisation" indexKey="organisation"/>
+</dimensions>
 ```
 
 ### Anticipated Changes
@@ -231,4 +226,3 @@ Forward fit to GeoNetwork development branch
 [GeoNetwork Lucene Index configuration]:http://geonetwork-opensource.org/manuals/trunk/eng/users/admin/advanced-configuration/index.html#lucene-configuration
 [GeoNetwork Faceted Search configuration]:http://geonetwork-opensource.org/manuals/trunk/eng/users/admin/advanced-configuration/index.html#faceted-search-configuration
 [Apache Lucene Faceted Search User's Guide]:http://lucene.apache.org/core/4_1_0/facet/org/apache/lucene/facet/doc-files/userguide.html
-
