@@ -117,10 +117,12 @@ http://vocab.aodn.org.au/aodn/def/Platform/Instance/65
 </def>
 <dimensions>
   <dimension name="Platform" indexKey="platform" classifier="au.org.emii.geonetwork.classifier.Platform">
+    <param name="thesaurusManager" type="org.fao.geonet.kernel.ThesaurusManager"/>
     <param name="conceptSchema" type="java.lang.String" value="http://environment.data.gov.au/aodn/def/Platform"/>
     <param name="classificationSchema" type="java.lang.String" value="http://vocab.aodn.org.au/PlatformClassificationScheme/SchemeNumber1"/>
   </dimension>
   <dimension name="Parameter" indexKey="parameter" classifier="org.fao.geonet.kernel.search.classifier.BroaderTerms">
+    <param name="thesaurusManager" type="org.fao.geonet.kernel.ThesaurusManager"/>
     <param name="conceptSchema" type="java.lang.String" value="http://environment.data.gov.au/aodn/def/Parameter"/>
   </dimension>
   <dimension name="Organisation" indexKey="organisation"/>
