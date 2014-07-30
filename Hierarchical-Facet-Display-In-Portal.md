@@ -76,11 +76,14 @@ Naturally if Ext.data.Tree was chosen to model the data, then Ext.tree.TreePanel
 When displaying the facets there is a caveat. If no category is selected, we shall show a browsable tree, however if a category was selected, we'll show just the selected category with a checkbox next to it.
 
 ## When No Category Selected
-TODO ADD PHOTO
+![](http://oi58.tinypic.com/143nh50.jpg)
+
+The tree will not be expanded by default.
 
 When a category is not selected, we'll show a tree widget (Ext.tree.TreePanel), representing the hierarchical data and categories per facet (dimension).
 
 ## When Category Selected
-TODO ADD PHOTO
+Assume `AAC` was selected, this is what the user should see:
+![](http://oi58.tinypic.com/14w4upl.jpg)
 
 When a category is selected, the familiar checkbox will be displayed next to the category.
