@@ -18,7 +18,7 @@ For the examples below, consider the following response coming back from Geonetw
   <dimension count="3" name="B">
     <category count="1" name="BA" />
     <category count="1" name="BB" />
-    <category count="1" name="BC />
+    <category count="1" name="BC" />
   </dimension>
   <dimension count="5" name="C">
     <category count="5" name="CA" />
