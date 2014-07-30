@@ -152,7 +152,7 @@ Drilldown Request
 -----------------
 
 ```
-http://catalogue-rc.aodn.org.au/geonetwork/srv/eng/q?fast=index&title=SOOP&drilldown.path=Platform/Ship&drilldown.path=Parameter/Biotic%20taxonomic%20identification
+http://catalogue-rc.aodn.org.au/geonetwork/srv/eng/q?fast=index&title=SOOP&Facet.Platform=Ship&Facet.Parameter=Biotic%20taxonomic%20identification
 ```
 
 Need to escape any embedded '/' in classification
