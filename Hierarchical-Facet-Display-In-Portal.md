@@ -89,3 +89,7 @@ Assume `AAC` was selected, this is what the user should see:
 When a category is selected, the familiar checkbox will be displayed next to the category.
 
 In this "mode" the UI component we are going to use it not going to make use of the tree hierarchy at all and will just display a label with a checkbox next to it. Regardless, the facet data model will still hold the full hierarchy in the data model.
+
+## Search Results
+
+Note:  The search results (on the right hand side) should display the top level terms next to Platform and Parameter - not the low level terms we see now.  The abstract should be removed and replaced with a link that reads "Read full metadata".
