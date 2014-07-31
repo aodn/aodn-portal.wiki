@@ -93,3 +93,9 @@ In this "mode" the UI component we are going to use it not going to make use of 
 ## Search Results
 
 Note:  The search results (on the right hand side) should display the top level terms next to Platform and Parameter - not the low level terms we see now.  The abstract should be removed and replaced with a link that reads "Read full metadata".
+
+The intention is to move from this:
+![](http://i62.tinypic.com/157hzeh.png)
+
+To something like this:
+![](http://i59.tinypic.com/2lv0c55.png)
