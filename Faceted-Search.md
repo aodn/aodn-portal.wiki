@@ -110,28 +110,28 @@ http://vocab.aodn.org.au/aodn/def/Platform/Instance/65
 <def>
   ...
   <hierarchical>
-    <dimension name="Platform" max="10" depth="2"/>
-    <dimension name="Parameter" max="10"/>
-    <dimension name="Organisation" sortBy="count" max="10" />
+    <dimension name="Platform" max="10" depth="2" format="DIMENSION"/>
+    <dimension name="Parameter" max="10"  format="DIMENSION"/>
+    <dimension name="Organisation" sortBy="count" max="10" format="DIMENSION"/>
   </hierarchical>
 </def>
 <dimensions>
-  <dimension name="Platform" indexKey="platform" classifier="au.org.emii.geonetwork.classifier.Platform">
+  <dimension name="platform" indexKey="platform" classifier="au.org.emii.geonetwork.classifier.Platform">
     <param name="thesaurusManager" type="org.fao.geonet.kernel.ThesaurusManager"/>
     <param name="conceptSchema" type="java.lang.String" value="http://environment.data.gov.au/aodn/def/Platform"/>
     <param name="classificationSchema" type="java.lang.String" value="http://vocab.aodn.org.au/PlatformClassificationScheme/SchemeNumber1"/>
   </dimension>
-  <dimension name="Parameter" indexKey="parameter" classifier="org.fao.geonet.kernel.search.classifier.BroaderTerms">
+  <dimension name="parameter" indexKey="parameter" classifier="org.fao.geonet.kernel.search.classifier.BroaderTerm">
     <param name="thesaurusManager" type="org.fao.geonet.kernel.ThesaurusManager"/>
     <param name="conceptSchema" type="java.lang.String" value="http://environment.data.gov.au/aodn/def/Parameter"/>
   </dimension>
-  <dimension name="Organisation" indexKey="organisation"/>
+  <dimension name="organisation" indexKey="organisation"/>
 </dimensions>
 ```
 
 ### Anticipated Changes
 
-Add support for looking up term classfications (ThesaurusManager?)
+Add support for looking up broader terms (ThesaurusManager/SKOS schema/Concept abstraction)
 
 Index term classifications as lucene catageories when indexing term (SearchManager)
 
@@ -152,7 +152,7 @@ Drilldown Request
 -----------------
 
 ```
-http://catalogue-rc.aodn.org.au/geonetwork/srv/eng/q?fast=index&title=SOOP&Facet.Platform=Ship&Facet.Parameter=Biotic%20taxonomic%20identification
+http://catalogue-rc.aodn.org.au/geonetwork/srv/eng/q?fast=index&title=SOOP&facet.q=Platform/Ship%26Parameter/Biotic%20taxonomic%20identification
 ```
 
 Need to escape any embedded '/' in classification
