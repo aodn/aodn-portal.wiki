@@ -90,7 +90,7 @@ Currently, no IMOS trajectory/timeseries follow the required CF conventions that
 
 #### IMOS NetCDF Subset Service - NetCDF based
 
-Until such time as we can make use of a more generic, conventions based subsetting service such as the NetCDF Subset Service, we could provide our own.  I'd suggest modelling this on the NetCDF Subset Service itself.  This would be targetted at current IMOS datasets.  GeoServer could then return the IMOS Subset Service url's for performing the subset.  The portal could be use this service to return subsetted netcdf files instead of unsubsetted ones. 
+Until such time as we can make use of a more generic, conventions based subsetting service such as the NetCDF Subset Service, we could provide our own.  I'd suggest modelling this on the NetCDF Subset Service itself.  This would be targetted at current IMOS datasets.  GeoServer could then return the IMOS Subset Service url's for performing the subset.  The portal could use this service to return subsetted netcdf files instead of unsubsetted ones. 
 
 #### NetCDF Output Format for Geoserver
 
