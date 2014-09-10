@@ -71,7 +71,8 @@ This option does not support trajectory data sets, is not extensible to other co
 
 Example URL:
 
-```http://thredds.ucar.edu/thredds/ncss/grib/NCEP/GFS/Global_0p5deg/best?north=47.0126&west=-114.841&east=-112.641&south=44.8534
+```
+http://thredds.ucar.edu/thredds/ncss/grib/NCEP/GFS/Global_0p5deg/best?north=47.0126&west=-114.841&east=-112.641&south=44.8534
     &time_start=present&time_duration=PT3H&accept=netcdf
     &var=v-component_of_wind_height_above_ground,u-component_of_wind_height_above_ground
  ```
