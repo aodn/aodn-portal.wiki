@@ -20,6 +20,7 @@ timeseries | A series of data points at the same spatial location with monotonic
 timeseriesProfile | A series of profile features at the same horizontal position with monotonically increasing times. | ANMN (Velocity), ABOS SOTS, ABOS SOFS (Surface properties), SRS OC BODAW\*
 
 \* stored in [continuous ragged] and/or [indexed ragged] format - harder to subset!
+
 \** data point is vector e.g. DISP[TIME][NUM_SPECTRUM], lsky[TIME][WAVELENGTH_lsky]
 
 #### Other
