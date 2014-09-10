@@ -79,7 +79,7 @@ http://thredds.ucar.edu/thredds/ncss/grib/NCEP/GFS/Global_0p5deg/best?north=47.0
 
 The NetCDF Subset Service, works with NetCDF files following known conventions, and in particular following conventions that can be used identify the type of data contained in the dataset and how it can be subsetted.  
 
-Refer to [CF Features and Feature Types] for a list of supported CF Feature Types.  They include profile, trajectory profile and time series as defined above.
+For example, conventions for [CF Features and Feature Types] can be used by the NetCDF Subset Service for supported feature types.
 
 The NetCDF Subset Service is new functionality that Unidata is introducing.  It is currently available as a configurable service in Thredds 4.3 for gridded data allowing subsetting of gridded data returning NetCDF and  point in gridded data returning NetCDF, CSV or XML.
 
