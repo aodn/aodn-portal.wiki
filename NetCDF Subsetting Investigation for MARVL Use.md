@@ -95,7 +95,7 @@ Until such time as we can make use of a more generic, conventions based subsetti
 
 #### NetCDF Output Format for Geoserver
 
-All of the options above map the functionality we provide through the portal via our database to a netcdf file based subsetting approach.  This creates a mismatch in terms of the subsetting capabilty we can provide for the netCDF output option we are trying to provide.  We also can't currently return NetCDF Subset files for data that isn't currently in NetCDF format.  We should really decide whether we are delivering data from the database or from the NetCDF files and either write a NetCDF output format for GeoServer or aome other database based service OR ensure all data is packaged as NetCDF data so we can use NetCDF Subsetting Services.
+All of the options above map the functionality we provide through the portal via our database to a netcdf file based subsetting approach.  This creates a mismatch in terms of the subsetting capabilty we can provide for the netCDF output option.  We also can't currently return NetCDF Subset files for data that isn't already in NetCDF format.  We should really decide whether we are delivering data from the database or from the NetCDF files and either write a NetCDF output format for GeoServer or some other database based service OR ensure all data is packaged as NetCDF data so we can use NetCDF Subsetting Services on all our data.
 
 [OPeNDAP Constraint Expressions]:http://docs.opendap.org/index.php/UserGuideOPeNDAPMessages#Constraint_Expressions
 [NODC Feature Types]:http://www.nodc.noaa.gov/data/formats/netcdf/v1.1/#templatesexamples
