@@ -8,7 +8,7 @@ Note that this document considers horizontal spatial subsetting only.  Vertical 
 ### IMOS Data Types
 
 #### NetCDF
-IMOS NetCDF data can be classified into types of data ([Scientific Feature Types]) as follows:
+IMOS NetCDF data can be grouped into different types of data with similar characteristics as follows (using [NODC Feature Types] feature type definitions):
 
 Data Type | Definition (From [NODC Feature Types]) | IMOS Data
 --------- | --------------- | --------
@@ -35,13 +35,11 @@ We currently support subsetting and aggregation of gridded data sets using gogod
 
 Non-gridded data is currently accessible for download via the portal in unsubsetted format via the BODAAC service.  Only files containing data meeting the requested spatial/temporal subsetting criteria are returned, but data in the file which does not meet the criteria is not removed.  
 
-Note: because each Argo and SOOP XBT file only contains data for a particular horizontal location/time, and files with spatial and temporal extents outside the requested spatial/temporal subsetting range won't be returned, Argo and SOOP XBT do not require further subsetting, but for consistency they should be included in any NetCDF Subsetting service used or developed.
-
 ### Ramadda
 
 The initial advice passed on from the MARVL developers was that Ramadda could perform the subsetting of NetCDF data that was desired.  For this reason, some time was spent looking at Ramadda subsetting options with a view to understanding how different data types could be subsetted and what lower level api's may be available for re-use for doing so.
 
-The result of this analysis was that Ramadda can actually only perform subsetting of IMOS gridded data and  IMOS timeseries data modified to look like gridded data.  
+The result of this analysis was that Ramadda can only actually perform subsetting of IMOS gridded data and IMOS timeseries data modified to look like gridded data.  
 
 According to Seb, the supported timeseries data had previously been modified to look like gridded data so that it could be downloaded in Ramadda this way.  I'm not sure this follows established conventions (CF) for timeseries data and an approach which does would be preferable.
 
