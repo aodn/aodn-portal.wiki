@@ -47,7 +47,7 @@ Point subsetting options were also presented for ANFOG, SOOP SST, SOOP TRV, SOOP
 
 It was later confirmed with the MARVL developers that the subsetting options tested/used were for gridded data. 
 
-Note that Ramadda uses the NetCDF java library and in particular support for Scientific feature Types described below described below to provide subsetting functionality, although it uses an earlier version than that now available.
+Note that Ramadda uses the NetCDF java library and in particular support for Scientific feature Types described below to provide subsetting functionality, although it uses an earlier version than that now available.
 
 ### Options Investigated
 
