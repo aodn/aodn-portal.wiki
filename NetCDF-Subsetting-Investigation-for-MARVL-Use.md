@@ -16,7 +16,7 @@ grid | Data represented or projected on a regular or irregular grid | ACORN, SRS
 trajectory | A series of data points along a path through space with monotonically increasing times. | AUV, SOOP TRV, SOOP TMV, SOOP SST, SOOP FRRF, SOOP CO2, SOOP BA, SOOP ASF (Flux product), ANFOG
 profile | An ordered set of data points along a vertical line at a fixed horizontal position and fixed time | Argo, SOOP XBT
 trajectoryProfile | A series of profile features located at points ordered along a trajectory. | AATAMS SATTAG\*, SOOP BA (Argo and SOOP XBT could be this as well).
-timeseries | A series of data points at the same spatial location with monotonically increasing times | FAIMMS, ANMN (Temperature, CTD, CO2), ABOS SOFS (Surface waves)\**, SRS OC RAD\**
+timeseries | A series of data points at the same spatial location with monotonically increasing times | FAIMMS, ANMN (Temperature, CTD, CO2), ABOS SOFS (Surface waves)\*\*, SRS OC RAD\*\*
 timeseriesProfile | A series of profile features at the same horizontal position with monotonically increasing times. | ANMN (Velocity), ABOS SOTS, ABOS SOFS (Surface properties), SRS OC BODAW\*
 
 \* stored in [continuous ragged] and/or [indexed ragged] format - harder to subset!
