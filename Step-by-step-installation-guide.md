@@ -12,6 +12,8 @@ Test your version with:
 
 Otherwise install via your package manager `$ sudo apt-get install java`
 
+The Portal currently requires Java version 1.7.
+
 ### PostgreSQL
 Install PostgreSQL. 
 
@@ -29,7 +31,7 @@ Log in to postgresql and set a password for the user
 
 `$ psql`
 
-`$ UPDATE USER aodn_portal WITH PASSWORD 'yourpassword';`
+`$ ALTER USER aodn_portal WITH PASSWORD 'yourpassword';`
 
 #### PostgreSQL Configuration
 You will likely need to change the postgres configuration to allow the portal application user to be able to connect, we have example configuration files [here](https://github.com/aodn/aodn-portal-config/tree/master/postgresql). The [postgresql.conf](https://github.com/aodn/aodn-portal-config/blob/master/postgresql/postgresql.conf) file has not been modified from a standard install so all you're likely to need to do is ensure that in the [pg_hba.conf](https://github.com/aodn/aodn-portal-config/blob/master/postgresql/pg_hba.conf) file `host` and `hostssl` have `md5` as their method;
