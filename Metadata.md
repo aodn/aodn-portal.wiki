@@ -1,4 +1,4 @@
-The AODN Geospatial Portal is a front end to GeoNetwork and to services that provide data.  The metadata served by GeoNetwork must reference online resources for WMS and data download services.  It must also be marked up with terms that conform to the AODN vocabularies.
+The AODN Geospatial Portal is a front end to GeoNetwork and other web services.  You will need to point your portal instance at a GeoNetwork instance. The metadata served by GeoNetwork must reference online resources for WMS and data download services.  It must also be marked up with terms that conform to the AODN vocabularies.
 
 # GeoNetwork
 
@@ -38,7 +38,7 @@ Each of your metadata records must include a link to a corresponding WMS layer s
     </gmd:CI_OnlineResource>
     </gmd:onLine>
 
-We can also display ncWMS layers in the AODN portal. Here is an example:
+The AODN portal can also display ncWMS layers. Here is an example:
 
     <gmd:onLine>
     <gmd:CI_OnlineResource>
@@ -85,7 +85,7 @@ Example:
     </gmd:onLine>
 
 ### List of URLs (BODAAC)
-We can also accept a link to a <a href="http://help.aodn.org.au/help/?q=node/69">BODAAC</a> service that returns OpenDAP URLs matching a query.  This option is useful if your data is stored in netCDF files instead of a relational database.  In this case users of the AODN portal will get a list of URLs if they click the download button.
+The AODN portal will also accept a link to a <a href="http://help.aodn.org.au/help/?q=node/69">BODAAC</a> service that returns OpenDAP URLs matching a query.  This option is useful if your data is stored in netCDF files instead of a relational database.  In this case users will get a list of URLs if they click the download button.
 
 Example:
 
@@ -129,7 +129,6 @@ GoGoDuck example:
     </gmd:onLine>
 
 
-
 nb. You also need a BODAAC section (see previous example)
    
 ### Attached data
@@ -155,7 +154,7 @@ Example:
     </gmd:onLine>
 
 ### Other download options
-The AODN supports the <a href="http://help.aodn.org.au/help/sites/help.aodn.org.au/files/AODAAC%20-%20DAP%20subsetting%20and%20aggregation-v9-20140311_1347.pdf">AODAAC</a>, which is similar to the GoGoDuck.
+The AODN portal supports the <a href="http://help.aodn.org.au/help/sites/help.aodn.org.au/files/AODAAC%20-%20DAP%20subsetting%20and%20aggregation-v9-20140311_1347.pdf">AODAAC</a>, which is similar to the GoGoDuck.
 
 
 # Vocabularies
