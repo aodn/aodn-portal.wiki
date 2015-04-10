@@ -59,6 +59,12 @@ The AODN portal can also display ncWMS layers. Here is an example:
     </gmd:description>
     </gmd:CI_OnlineResource>
     </gmd:onLine>
+
+### Download Options
+
+Download types and configurations are documented <a href="https://github.com/aodn/aodn-portal/wiki/Configuring-downloads-in-metadata-records">here</a>.
+
+Some examples follow:
    
 ### Linking to a WFS for data download
 You also need to include a download service in your metadata.  The AODN portal will send a request to your download service when the user clicks "download". 
@@ -160,4 +166,3 @@ The AODN portal supports the <a href="http://help.aodn.org.au/help/sites/help.ao
 # Vocabularies
 
 Our vocabularies are available separately via the <a href="http://researchdata.ands.org.au/apps/vocab_service/">ANDS vocabulary service</a>.
-
