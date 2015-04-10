@@ -10,7 +10,7 @@ Restart tomcat after you've changed the file and you should see any public metad
 ## Adding Metadata
 The AODN portal depends on metadata from GeoNetwork that conforms to the ISO19115-MCP standard. The portal uses online resources defined in the metadata (such as web map and data download services) to provide visualization, filtering, and download functionality. 
 
-Documentation describing how to configure your metadata is available here.
+Documentation describing how to configure your metadata is available <a href="https://github.com/aodn/aodn-portal/wiki/Metadata">here</a>.
 
 ## Adding A Server
 The AODN portal will not use untrusted WMS and WFS servers.  You must configure a white list in your portal.groovy file.
