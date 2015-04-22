@@ -1,7 +1,20 @@
 This is a walk through guide to get your portal serving data once you have it installed.
 
 ## Adding a GeoNetwork
-The AODN portal needs a GeoNetwork instance to provide search functionality. You can either install your own GeoNetwork or point your portal at an existing one. Either way, your portal will need to know where to find a GeoNetwork. You configure this by adding a line to your potal.groovy file.  For example:
+The AODN portal needs a GeoNetwork instance to provide search functionality. 
+
+We recommend using the IMOS version of GeoNetwork.  You can find the latest version on our <a href="https://jenkins.aodn.org.au/job/GeoNetwork_prod/">Jenkins server</a>. Download geonetwork.war and deploy it to a tomcat instance.
+
+nb. Our GeoNetwork build contains all the necessary schema plugins.  
+
+You will also need to install our thesauri.  Please download the following SKOS vocabulary files:
+
+<a href="https://researchdata.ands.org.au/apps/vocab_service/#!/view/114">Parameter vocabulary</a>
+<a href="https://researchdata.ands.org.au/apps/vocab_service/#!/view/115">Platform vocabulary</a>
+
+Import these into geonetwork via the geonetwork admin interface.
+
+Your portal will need to know where to find a GeoNetwork. You configure this by adding a line to your potal.groovy file.  For example:
 
 ```geonetwork.url = "https://catalogue-123.aodn.org.au/geonetwork"```
 
