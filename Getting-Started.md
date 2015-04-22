@@ -10,6 +10,7 @@ nb. Our GeoNetwork build contains all the necessary schema plugins.
 You will also need to install our thesauri.  Please download the following SKOS vocabulary files:
 
 <a href="https://researchdata.ands.org.au/apps/vocab_service/#!/view/114">Parameter vocabulary</a>
+
 <a href="https://researchdata.ands.org.au/apps/vocab_service/#!/view/115">Platform vocabulary</a>
 
 Import these into geonetwork via the geonetwork admin interface.
