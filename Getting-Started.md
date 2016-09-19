@@ -15,7 +15,7 @@ You will also need to install our thesauri.  Please download the following SKOS 
 
 Import these into geonetwork via the geonetwork admin interface.
 
-Your portal will need to know where to find a GeoNetwork. You configure this by adding a line to your potal.groovy file.  For example:
+Your portal will need to know where to find a GeoNetwork. You configure this by adding a line to your Portal.groovy file.  For example:
 
 ```geonetwork.url = "https://catalogue-123.aodn.org.au/geonetwork"```
 
