@@ -3,7 +3,7 @@ This is a walk through guide to get your portal serving data once you have it in
 ## Adding a GeoNetwork
 The AODN portal needs a GeoNetwork instance to provide search functionality. 
 
-We recommend using the IMOS version of GeoNetwork.  You can find the latest version on our <a href="https://jenkins.aodn.org.au/job/GeoNetwork_prod/">Jenkins server</a>. Download geonetwork.war and deploy it to a tomcat instance.
+We recommend using the IMOS version of GeoNetwork.  You can find the latest version on our <a href="http://imos-binary.s3-website-ap-southeast-2.amazonaws.com/?prefix=jobs/geonetwork_prod/">public S3 bucket</a>. Download geonetwork.war and deploy it to a tomcat instance.
 
 nb. Our GeoNetwork build contains all the necessary schema plugins.  
 
