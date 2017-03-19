@@ -20,7 +20,7 @@ Edit tomcat configuration files and set memory requirements
 
 Edit the line JAVA_OPTS as follows:
 
-`JAVA_OPTS="-Djava.security.egd=file:/dev/./urandom -Djava.awt.headless=true -Xmx512m -XX:MaxPermSize=256m -XX:+UseConcMarkSweepGC"`
+`JAVA_OPTS="-Djava.security.egd=file:/dev/./urandom -Djava.awt.headless=true -Xmx1024m -XX:MaxPermSize=256m -XX:+UseConcMarkSweepGC"`
 
 By default, the tomcat webapps directory is `/usr/share/tomcat/webapps`
 
