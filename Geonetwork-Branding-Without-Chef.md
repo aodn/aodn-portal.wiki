@@ -8,7 +8,7 @@ Go to the directory `./conf/Catalina/localhost` and create the file `geonetwork.
 Set permissions on the file:
 
 `chmod 755 geonetwork.xml`
-`chown tomcat.tomcat geonetwork.xml` (where tomcat is the default tomcat user)
+`chown tomcat.tomcat geonetwork.xml` (where tomcat is the default tomcat user; the name of the file must be the same as the webapp folder name, adjust as appropriate)
 
 Edit the file to create the environment variable for geonetwork config overrides:
 
