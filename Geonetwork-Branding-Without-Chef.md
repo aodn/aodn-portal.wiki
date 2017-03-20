@@ -22,7 +22,7 @@ Edit the file to create the environment variable for geonetwork config overrides
 </Context>
 ```
 
-Now we need to create the file defined in the `aodn.configuration` environment variable. 
+Now we need to create the file defined in the `aodn.configuration` environment variable. If the geonetwork folder does not exist under conf, create it here. 
 
 Go to `/usr/share/tomcat/webapps/geonetwork/conf/geonetwork` and create the file `config-overrides.xml`. 
 
@@ -45,6 +45,21 @@ Edit the file with the following:
         </addXml>
     </file>
 </overrides>
+```
+
+To configure geoserver baselayers for geonetwork, add the following lines:
+
+```
+    <file name=".*WEB-INF/config-gui\.xml">
+        <replaceXML xpath="mapSearch/layers">
+            <layer server="https://my_geoserver/geoserver/wms" tocName="Borders"  params="{layers: 'gn:ne_50m_boundary_da,gn:ne_50m_boundary_lines_land,gn:ne_50m_coastline', transparent: 'true', format: 'image/png'}"  options="{}" />
+            <layer server="https://my_geoserver/geoserver/wms" tocName="Ortophoto" params="{layers: 'gn:world', format: 'image/jpeg'}" options="{isBaseLayer: true}" />
+        </replaceXML>
+        <replaceXML xpath="mapViewer/layers">
+            <layer server="https://my_geoserver/geoserver/wms" tocName="Borders"  params="{layers: 'gn:ne_50m_boundary_da,gn:ne_50m_boundary_lines_land,gn:ne_50m_coastline', transparent: 'true', format: 'image/png'}"  options="{}" />
+            <layer server="https://my_geoserver/geoserver/wms" tocName="Ortophoto" params="{layers: 'gn:world', format: 'image/jpeg'}" options="{isBaseLayer: true}" />
+        </replaceXML>
+    </file>
 ```
 
 Restart tomcat to pick up the config changes `sudo systemctl restart tomcat`
