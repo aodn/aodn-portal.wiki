@@ -47,7 +47,7 @@ Edit the file with the following:
 </overrides>
 ```
 
-To configure geoserver baselayers for geonetwork, add the following lines:
+To configure geoserver baselayers for geonetwork, add the following lines within the `overrides` tag:
 
 ```
     <file name=".*WEB-INF/config-gui\.xml">
