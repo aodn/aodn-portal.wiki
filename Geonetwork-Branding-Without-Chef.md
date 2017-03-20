@@ -28,8 +28,8 @@ Go to `/usr/share/tomcat/webapps/geonetwork/conf/geonetwork` and create the file
 
 Set permissions on the file: 
 
-`chmod 755 geonetwork.xml`
-`chown tomcat.tomcat geonetwork.xml`
+`chmod 755 config-overrides.xml`
+`chown tomcat.tomcat config-overrides.xml`
 
 Edit the file with the following:
 
