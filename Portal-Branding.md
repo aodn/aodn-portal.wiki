@@ -18,7 +18,7 @@ Edit the file to create the environment variable for portal groovy config:
     <!-- Default set of monitored resources -->
     <WatchedResource>WEB-INF/web.xml</WatchedResource>
 
-    <Environment name="aodn.configuration" value="/usr/share/tomcat/webapps/portal/conf/portal/Portal.groovy" type="java.lang.String" override="true"/>
+    <Environment name="aodn.configuration" value="/usr/share/tomcat/portal_config/Portal.groovy" type="java.lang.String" override="true"/>
 
 </Context>
 ```
