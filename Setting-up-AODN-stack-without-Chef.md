@@ -99,3 +99,12 @@ Copy the artifacts to `/usr/share/tomcat/webapps` and set the permissions on eac
 Tomcat should automatically unpack the wars and start the webapps. 
 
 Log files are in `/usr/share/tomcat/logs`. The primary log file is catalina.out
+
+Create a folder to contain the geonetwork and portal configuration files:
+In this case, the folders have been created at `/usr/share/tomcat/geonetwork_config` and `/usr/share/tomcat/portal_config`. 
+
+Create the geonetwork config-overrides.xml file as per https://github.com/aodn/aodn-portal/wiki/Geonetwork-Branding. Place the config overrides file in the directory `/usr/share/tomcat/geonetwork_config` 
+
+The JAVA_OPTS in the tomcat config will need to be modified to pick up the geonetwork config overrides:
+
+Add the line `-Dgeonetwork.jeeves.configuration.overrides.file=/usr/share/tomcat/geonetwork_config/config-overrides.xml`
