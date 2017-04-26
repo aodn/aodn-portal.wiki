@@ -108,3 +108,5 @@ Create the geonetwork config-overrides.xml file as per https://github.com/aodn/a
 The JAVA_OPTS in the tomcat config will need to be modified to pick up the geonetwork config overrides:
 
 Add the line `-Dgeonetwork.jeeves.configuration.overrides.file=/usr/share/tomcat/geonetwork_config/config-overrides.xml`
+
+To set the Geoserver data directory, add the line `-DGEOSERVER_DATA_DIR=/usr/share/tomcat/webapps/geoserver/data` to the JAVA_OPTS variable and restart tomcat to apply the changes. 
