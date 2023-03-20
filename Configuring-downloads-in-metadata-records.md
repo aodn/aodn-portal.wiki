@@ -1,6 +1,6 @@
 The Portal uses the metadata record alone to determine the download options for a particular data collection.
 
-The list of protocols with their associated download option (label shown on step 3) and handlers is as follow:
+The full list of protocols with their associated download option (label shown on step 3) and handlers is as follow:
 
 | Protocol | Download Options | Handler |
 | -- | -- | -- |
@@ -25,6 +25,7 @@ To set one of this protocol for a dataset collection:
 
 To find working example of other collections that are using the protocol you're thinking of using, type in the protocol's name in the Geonetwork search bar. The search runs on the xml file of the record, therefore would include the protocol's name.
 
+Below are the most used protocols with their settings needed in the metadata record:
 
 Service | Feature | Online resource type / Protocol | Name of the resource | Online resource href / Linkage
 --------|---------|----------------------|----------------------|---------------------
