@@ -23,7 +23,7 @@ To set one of this protocol for a dataset collection:
 To find working example of other collections that are using the protocol you're thinking of using, type in the protocol's name in the Geonetwork search bar. The search runs on the xml file of the record, therefore would include the protocol's name.
 
 
-Service | Feature | Online resource type | Name of the resource | Online resource href / Linkage
+Service | Feature | Online resource type / Protocol | Name of the resource | Online resource href / Linkage
 --------|---------|----------------------|----------------------|---------------------
 WFS | CSV download, Python code snippet download | OGC:WFS-1.0.0-http-get-capabilities | Name of the layer e.g. `aatams_sattag_qc_nrt_profile_data` | URL of the Geoserver e.g. `http://geoserver-rc.aodn.org.au/geoserver/ows`
 BODAAC | Download size estimation, List of URLs, Unsubsetted NetCDF | IMOS:AGGREGATION--bodaac | Name of the layer containing the URLs, the `#` symbol, then the name of the column containing the source URL (with no spaces) e.g. `acorn_hourly_avg_rot_nonqc_timeseries_url#file_url` | URL of the Geoserver e.g. `http://geoserver-rc.aodn.org.au/geoserver/ows`
