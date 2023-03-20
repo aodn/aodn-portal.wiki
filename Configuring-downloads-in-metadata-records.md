@@ -1,18 +1,18 @@
 The Portal uses the metadata record alone to determine the download options for a particular data collection.
 
-The list of download handlers with their associated protocols is as follow:
+The list of protocols with their associated download option (label shown on step 3) and handlers is as follow:
 
-| Handler | Protocol | Download Options | 
+| Protocol | Download Options | Handler |
 | -- | -- | -- |
-| BodaacDownloadHandler | IMOS:AGGREGATION--bodaac | 'List of URLs' , Un-subsetted NetCDFs |
-| AlaDownloadHandler | ALA:Occurrence-download | CSV - ALA , TSV - ALA , SHP - ALA |
-| DataTrawlerDownloadHandler | WWW:DOWNLOAD-1.0-http--csiro-oa-app | CSV - DataTrawler |
-| FileListDownloadHandler | AODN:FILE-list | Un-subsetted Non-NetCDFs |
-| GogoduckDownloadHandler, PointCSVDownloadHandler | OGC:WPS--gogoduck | NetCDF - gridded , CSV - gridded (point timeseries) |
-| GaDownloadHandler | GA:Download | GeoTIFF |
-| PythonDownloadHandler | 'OGC:WFS' ,  'OGC:WFS-1.0.0-http-get-capabilities | Python | 
-| ShapeFileDownloadHandler | OGC:WFS-1.0.0-http-get-feature--shapefile | Shapefile |
-| WfsDownloadHandler | OGC:WFS, OGC:WFS-1.0.0-http-get-capabilities | CSV - non-gridded |
+| IMOS:AGGREGATION--bodaac | 'List of URLs' , Un-subsetted NetCDFs | BodaacDownloadHandler |
+| ALA:Occurrence-download | CSV - ALA , TSV - ALA , SHP - ALA | AlaDownloadHandler |
+| WWW:DOWNLOAD-1.0-http--csiro-oa-app | CSV - DataTrawler | DataTrawlerDownloadHandler |
+| AODN:FILE-list | Un-subsetted Non-NetCDFs | FileListDownloadHandler |
+| OGC:WPS--gogoduck | NetCDF - gridded , CSV - gridded (point timeseries) | GogoduckDownloadHandler, PointCSVDownloadHandler |
+| GA:Download | GeoTIFF | GaDownloadHandler |
+| 'OGC:WFS' ,  'OGC:WFS-1.0.0-http-get-capabilities | Python |  PythonDownloadHandler |
+| ShapeFileDownloadHandler | OGC:WFS-1.0.0-http-get-feature--shapefile | Shapefile | ShapeFileDownloadHandler |
+| OGC:WFS, OGC:WFS-1.0.0-http-get-capabilities | CSV - non-gridded | WfsDownloadHandler |
 
 
 To set one of this protocol for a dataset collection:
