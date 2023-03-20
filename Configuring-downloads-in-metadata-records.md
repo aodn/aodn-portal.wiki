@@ -1,7 +1,7 @@
 The Portal uses the metadata record alone to determine the download options for a particular data collection.
 
 The list of download handlers with their associated protocols is as follow:
-| Handler | Protocol | Download Options label| 
+| Handler | Protocol | Download Options | 
 | -- | -- | -- |
 | BodaacDownloadHandler | IMOS:AGGREGATION--bodaac | 'List of URLs' , Un-subsetted NetCDFs |
 | AlaDownloadHandler | ALA:Occurrence-download | CSV - ALA , TSV - ALA , SHP - ALA |
