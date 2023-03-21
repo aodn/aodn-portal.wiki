@@ -32,3 +32,6 @@ WFS | CSV download, Python code snippet download | OGC:WFS-1.0.0-http-get-capabi
 BODAAC | Download size estimation, List of URLs, Unsubsetted NetCDF | IMOS:AGGREGATION--bodaac | Name of the layer containing the URLs, the `#` symbol, then the name of the column containing the source URL (with no spaces) e.g. `acorn_hourly_avg_rot_nonqc_timeseries_url#file_url` | URL of the Geoserver e.g. `http://geoserver-rc.aodn.org.au/geoserver/ows`
 GoGoDuck | Subsetted NetCDF download | OGC:WPS--gogoduck| Name of the layer containing the URLs e.g. `cars_australia_weekly`| URL of the Geoserver e.g. `http://geoserver-rc.aodn.org.au/geoserver`
 FILE-list | Download original files listed in WFS | AODN:FILE-list | Name of download option in Portal, this will change the download label on step 3. e.g. `Un-subsetted Non-NetCDFs`, `Original CSV files`, `Original files (zipped)` | Complete Geoserver WFS request to get file URLs in CSV format e.g. `http://geoserver-rc.aodn.org.au/geoserver/ows?service=WFS&request=GetFeature&typeName=aodn_nsw_oeh_bathy_map&propertyName=url&outputFormat=csv`, `https://geoserver-rc.aodn.org.au/geoserver/ows?service=WFS&request=GetFeature&typeName=imos:animal_tracking_acoustic_qc_detection_map&propertyName=url&outputFormat=csv`
+--------|---------|----------------------|----------------------|---------------------
+
+**ADD a note on multi WFS**
