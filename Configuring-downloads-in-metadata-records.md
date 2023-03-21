@@ -5,7 +5,7 @@ The full list of protocols with their associated download option (label shown on
 | Protocol | Download Options | Handler |
 | -- | -- | -- |
 | OGC:WFS, OGC:WFS-1.0.0-http-get-capabilities | CSV - non-gridded | WfsDownloadHandler |
-| 'OGC:WFS' ,  'OGC:WFS-1.0.0-http-get-capabilities | Python |  PythonDownloadHandler |
+| OGC:WFS , OGC:WFS-1.0.0-http-get-capabilities | Python |  PythonDownloadHandler |
 | IMOS:AGGREGATION--bodaac | 'List of URLs' , Un-subsetted NetCDFs | BodaacDownloadHandler |
 | OGC:WPS--gogoduck | NetCDF - gridded , CSV - gridded (point timeseries) | GogoduckDownloadHandler, PointCSVDownloadHandler |
 | AODN:FILE-list | Un-subsetted Non-NetCDFs | FileListDownloadHandler |
