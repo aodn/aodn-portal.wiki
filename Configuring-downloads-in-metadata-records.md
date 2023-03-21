@@ -4,16 +4,15 @@ The full list of protocols with their associated download option (label shown on
 
 | Protocol | Download Options | Handler |
 | -- | -- | -- |
+| OGC:WFS, OGC:WFS-1.0.0-http-get-capabilities | CSV - non-gridded | WfsDownloadHandler |
+| 'OGC:WFS' ,  'OGC:WFS-1.0.0-http-get-capabilities | Python |  PythonDownloadHandler |
 | IMOS:AGGREGATION--bodaac | 'List of URLs' , Un-subsetted NetCDFs | BodaacDownloadHandler |
+| OGC:WPS--gogoduck | NetCDF - gridded , CSV - gridded (point timeseries) | GogoduckDownloadHandler, PointCSVDownloadHandler |
+| AODN:FILE-list | Un-subsetted Non-NetCDFs | FileListDownloadHandler |
+| ShapeFileDownloadHandler | OGC:WFS-1.0.0-http-get-feature--shapefile | Shapefile | ShapeFileDownloadHandler |
 | ALA:Occurrence-download | CSV - ALA , TSV - ALA , SHP - ALA | AlaDownloadHandler |
 | WWW:DOWNLOAD-1.0-http--csiro-oa-app | CSV - DataTrawler | DataTrawlerDownloadHandler |
-| AODN:FILE-list | Un-subsetted Non-NetCDFs | FileListDownloadHandler |
-| OGC:WPS--gogoduck | NetCDF - gridded , CSV - gridded (point timeseries) | GogoduckDownloadHandler, PointCSVDownloadHandler |
 | GA:Download | GeoTIFF | GaDownloadHandler |
-| 'OGC:WFS' ,  'OGC:WFS-1.0.0-http-get-capabilities | Python |  PythonDownloadHandler |
-| ShapeFileDownloadHandler | OGC:WFS-1.0.0-http-get-feature--shapefile | Shapefile | ShapeFileDownloadHandler |
-| OGC:WFS, OGC:WFS-1.0.0-http-get-capabilities | CSV - non-gridded | WfsDownloadHandler |
-
 
 To set one of this protocol for a dataset collection:
 1. add/update the "OnLine resource", under "Distribution" when editing the metadata record (Note: use full view)
