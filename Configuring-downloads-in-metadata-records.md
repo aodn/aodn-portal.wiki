@@ -15,7 +15,7 @@ The full list of protocols with their associated download option (label shown on
 
 To set one of this protocol for a dataset collection:
 1. add/update the "OnLine resource", under "Distribution" when editing the metadata record (Note: use full view)
-1. select one Protocol
+1. select one Protocol or copy the name of the protocol if not listed in the drop down
 1. Update the following (see examples in the table below):
     - Linkage
     - Name of the resource
